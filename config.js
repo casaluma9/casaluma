@@ -126,13 +126,26 @@ let _configuracionNegocioPromise = null;
    las demás páginas no necesitan bajar todos los productos. Si no hay Worker,
    o es una versión vieja sin "inicio", devuelve null y todo sigue como antes. */
 let _inicioCatalogoPromise = null;
+/** fetch con tiempo límite (v2.8.2) */
+function _fetchConLimite(url, ms){
+  if(typeof AbortController === "undefined") return fetch(url);
+  const ctl = new AbortController();
+  const timer = setTimeout(() => ctl.abort(), ms);
+  return fetch(url, { signal: ctl.signal }).finally(() => clearTimeout(timer));
+}
+
 function obtenerInicioCatalogo(){
   if(typeof window === "undefined" || !window.VEEK_PEDIR_INICIO || !API_URL_LECTURA_BASE) return Promise.resolve(null);
   if(!_inicioCatalogoPromise){
-    _inicioCatalogoPromise = fetch(API_URL_LECTURA_BASE + "?action=inicio")
+    // v2.8.2: con tiempo límite. Antes, si el Worker no contestaba, la
+    // página quedaba esperando sin fin detrás de la pantalla de carga.
+    const ctl = typeof AbortController !== "undefined" ? new AbortController() : null;
+    const timer = ctl ? setTimeout(() => ctl.abort(), 15000) : null;
+    _inicioCatalogoPromise = fetch(API_URL_LECTURA_BASE + "?action=inicio", ctl ? { signal: ctl.signal } : undefined)
       .then(res => res.ok ? res.json() : null)
       .then(d => (d && d.success && d.productos && d.configuracionNegocio) ? d : null)
-      .catch(() => null);
+      .catch(() => null)
+      .finally(() => { if(timer) clearTimeout(timer); });
   }
   return _inicioCatalogoPromise;
 }
@@ -143,12 +156,12 @@ async function obtenerConfiguracionNegocioCruda(apiUrl){
     _configuracionNegocioPromise = obtenerInicioCatalogo()
       .then(ini => {
         if(ini) return ini.configuracionNegocio;
-        return fetch(lectura + "?action=configuracionNegocio")
+        return _fetchConLimite(lectura + "?action=configuracionNegocio", 15000)
       .then(res => { if(!res.ok) throw new Error("HTTP " + res.status); return res.json(); })
       .catch(err => {
         // Si el Worker falla, se reintenta directo contra Apps Script.
         if(lectura === apiUrl) throw err;
-        return fetch(apiUrl + "?action=configuracionNegocio").then(res => res.json());
+        return _fetchConLimite(apiUrl + "?action=configuracionNegocio", 30000).then(res => res.json());
       });
       })
       .catch(err => {
