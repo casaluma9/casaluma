@@ -2,7 +2,7 @@
  "_LEEME": "Lo usa generar-sitemap.js para que lastmod sea la fecha real del último cambio de cada página. No editar.",
  "urls": {
   "https://casaluma9.github.io/casaluma/": {
-   "huella": "07850303426b9abaf375",
+   "huella": "ae74622cc09368e27a5a",
    "fecha": "2026-12-12"
   },
   "https://casaluma9.github.io/casaluma/categoria/bazar/": {
@@ -58,7 +58,7 @@
    "fecha": "2026-12-12"
   },
   "https://casaluma9.github.io/casaluma/categoria/navidad/": {
-   "huella": "e781d5df09d61944c79f",
+   "huella": "e3c61a84530498043d7a",
    "fecha": "2026-12-12"
   },
   "https://casaluma9.github.io/casaluma/categoria/regaleria/": {
@@ -602,7 +602,7 @@
    "fecha": "2026-12-12"
   },
   "https://casaluma9.github.io/casaluma/producto/2026318450038-luces-led-multicolor-x100/": {
-   "huella": "84fdaadefb9f757a9981",
+   "huella": "135b56a10ef3514c8521",
    "fecha": "2026-12-12"
   },
   "https://casaluma9.github.io/casaluma/producto/2026318450076-luces-arroz-calidas-x100/": {
@@ -1271,10 +1271,6 @@
   },
   "https://casaluma9.github.io/casaluma/producto/6950260403223-boas-verde-fina-2-metros/": {
    "huella": "aa96723a9e97791a4268",
-   "fecha": "2026-12-12"
-  },
-  "https://casaluma9.github.io/casaluma/producto/6951260401035-cortina-de-luces-led-lluvia-estrella-multicolor-3x0-6-m/": {
-   "huella": "71f5a6f3f5c176553722",
    "fecha": "2026-12-12"
   },
   "https://casaluma9.github.io/casaluma/producto/6952022211534-muneca-trapo-musical/": {
@@ -2014,7 +2010,7 @@
    "fecha": "2026-12-12"
   },
   "https://casaluma9.github.io/casaluma/producto/7790780126207-papa-noel-piernas-retractil/": {
-   "huella": "5ad97e4eeeed512a4e09",
+   "huella": "35fcc99aeea01464bd87",
    "fecha": "2026-12-12"
   },
   "https://casaluma9.github.io/casaluma/producto/7790780126412-anteojos-fantasia-navidenos/": {
@@ -2026,23 +2022,23 @@
    "fecha": "2026-12-12"
   },
   "https://casaluma9.github.io/casaluma/producto/7790780127082-vela-led-a-pila-7cm/": {
-   "huella": "72a8243a9c87a7270a99",
+   "huella": "1a7faaf17f1ef0526945",
    "fecha": "2026-12-12"
   },
   "https://casaluma9.github.io/casaluma/producto/7790780127099-vela-led-a-pila-8cm/": {
-   "huella": "6830b3824759fa17f223",
+   "huella": "7aaa45390a2639731a09",
    "fecha": "2026-12-12"
   },
   "https://casaluma9.github.io/casaluma/producto/7790780127709-estrella-puntal-15x15cm/": {
-   "huella": "8b2fb73e5ed054211783",
+   "huella": "7c4cd7d5235a2794f1b0",
    "fecha": "2026-12-12"
   },
   "https://casaluma9.github.io/casaluma/producto/7790780128270-cinta-navidena-6cm-x-2-7-m/": {
-   "huella": "9d3b40b6d4611a10e24d",
+   "huella": "181609b81de7138f418b",
    "fecha": "2026-12-12"
   },
   "https://casaluma9.github.io/casaluma/producto/7790780128294-cinta-navidena-2-5cm-x-2-7-m/": {
-   "huella": "2f93cffd366c9f27361f",
+   "huella": "303be0011021e7c25bff",
    "fecha": "2026-12-12"
   },
   "https://casaluma9.github.io/casaluma/producto/7790780128713-lunchera-termica-acero/": {
@@ -2066,11 +2062,7 @@
    "fecha": "2026-12-12"
   },
   "https://casaluma9.github.io/casaluma/producto/7790780146236-set-de-20-esferas-navidenas-5cm/": {
-   "huella": "686bd07b474140c7a7f5",
-   "fecha": "2026-12-12"
-  },
-  "https://casaluma9.github.io/casaluma/producto/7790780146267-set-de-20-esferas-navidenas-5cm/": {
-   "huella": "fb1b801a124d2bfa9191",
+   "huella": "24ce36a38de8eadb3804",
    "fecha": "2026-12-12"
   },
   "https://casaluma9.github.io/casaluma/producto/7790780146878-anteojos-2027/": {
