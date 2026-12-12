@@ -96,6 +96,27 @@ if (existe("index.html")) {
   h = h.replace(/(<script type="application\/ld\+json" id="schema-negocio">[\s\S]*?"name":\s*)"[^"]*"/, `$1${JSON.stringify(empresa)}`);
   h = h.replace(/(<script type="application\/ld\+json" id="schema-negocio">[\s\S]*?"url":\s*)"[^"]*"/, `$1${JSON.stringify(sitioUrl)}`);
 
+  // Textos visibles con nombre y dirección (los lee Google sin JavaScript y
+  // los exige scripts/verificar-seo.js). Antes quedaban los del cliente con
+  // el que se armó la plantilla: el sitio de otro negocio mostraba esa
+  // dirección y el workflow fallaba en "Verificar SEO" sin publicar nada.
+  const dirComercial = String(c.direccionComercial || c.direccion || "").trim();
+  const calle = dirComercial.split(",")[0].trim();
+  const telefono = String(c.whatsapp || "").replace(/\D/g, "");
+  // banner (texto de respaldo; si en Configuración hay título/subtítulo, app.js los reemplaza)
+  h = h.replace(/(<h1[^>]*id="hero-titulo"[^>]*>\s*)[^:<]+(:)/, `$1${esc(empresa)}$2`);
+  if (dirComercial) {
+    h = h.replace(/(<p[^>]*id="hero-subtitulo"[^>]*>)[\s\S]*?(<\/p>)/, `$1\n                ${esc(dirComercial)} · Envíos a toda Argentina\n            $2`);
+    h = h.replace(/(<h3>Dónde estamos<\/h3>\s*<p>)[^<]*(<\/p>)/, `$1${esc(dirComercial)}, Argentina.$2`);
+  }
+  // bloque "Sobre el negocio"
+  h = h.replace(/(<h2 id="seo-info-titulo">)[^:<]+(:)/, `$1${esc(empresa)}$2`);
+  h = h.replace(/(<section class="seo-info"[^>]*>[\s\S]*?<p>En <strong>)[^<]*(<\/strong>)/, `$1${esc(empresa)}$2`);
+  // schema.org: dirección y teléfono
+  if (calle) h = h.replace(/(<script type="application\/ld\+json" id="schema-negocio">[\s\S]*?"streetAddress":\s*)"[^"]*"/, `$1${JSON.stringify(calle)}`);
+  if (telefono) h = h.replace(/(<script type="application\/ld\+json" id="schema-negocio">[\s\S]*?"telephone":\s*)"[^"]*"/, `$1${JSON.stringify("+" + telefono)}`);
+  if (c.codigoPostal) h = h.replace(/(<script type="application\/ld\+json" id="schema-negocio">[\s\S]*?"postalCode":\s*)"[^"]*"/, `$1${JSON.stringify(String(c.codigoPostal).trim())}`);
+
   // Verificación de Google Search Console por meta tag (si se cargó un código, no un archivo)
   const metaVerif = /\s*<meta name="google-site-verification" content="[^"]*">/i;
   if (verif && !/\.html$/i.test(verif)) {

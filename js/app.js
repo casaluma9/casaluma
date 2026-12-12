@@ -170,7 +170,49 @@ async function cargarConfigCliente() {
 const CANTIDAD_PRODUCTOS_NUEVOS = 8;
 
 // Versión de la página pública (se ve en la consola y viaja en los informes de error)
-const VERSION_CATALOGO = "2.8.2";
+const VERSION_CATALOGO = "2.8.4";
+
+/* =====================================================================
+   v2.8.4: BOOTSTRAP SIEMPRE DISPONIBLE PARA LOS MODALES
+   Si bootstrap.min.js no llegaba (CDN caído o bloqueado, datos móviles
+   lentos, bloqueadores), tocar un producto tiraba "bootstrap is not
+   defined" y no se abría nada: ni la ficha, ni el carrito, ni el pedido.
+   Ahora la copia es del propio sitio y, si igual falta, se carga en el
+   momento (copia local y después el CDN) antes de abrir el modal.
+===================================================================== */
+const FUENTES_BOOTSTRAP = ["vendor/bootstrap/bootstrap.min.js?v=5.3.3", "https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.min.js"];
+let _promesaBootstrap = null;
+function cargarBootstrap(){
+    if(typeof bootstrap !== "undefined") return Promise.resolve();
+    if(_promesaBootstrap) return _promesaBootstrap;
+    _promesaBootstrap = (async () => {
+        for(const src of FUENTES_BOOTSTRAP){
+            try{
+                await new Promise((ok, mal) => {
+                    const s = document.createElement("script");
+                    s.src = src; s.onload = ok; s.onerror = mal;
+                    document.head.appendChild(s);
+                });
+                if(typeof bootstrap !== "undefined") return;
+            }catch(e){ /* probar la siguiente */ }
+        }
+        throw new Error("No se pudo cargar bootstrap");
+    })();
+    _promesaBootstrap.catch(() => { _promesaBootstrap = null; });
+    return _promesaBootstrap;
+}
+/** Abre un modal; si Bootstrap todavía no está, lo carga primero */
+function mostrarModal(el){
+    if(!el) return;
+    if(typeof bootstrap !== "undefined"){ bootstrap.Modal.getOrCreateInstance(el).show(); return; }
+    cargarBootstrap()
+        .then(() => bootstrap.Modal.getOrCreateInstance(el).show())
+        .catch(() => alert("No se pudo abrir esta ventana: revisá tu conexión y recargá la página."));
+}
+/** Cierra un modal si está abierto (sin Bootstrap no pudo haberse abierto) */
+function ocultarModal(el){
+    if(el && typeof bootstrap !== "undefined") bootstrap.Modal.getInstance(el)?.hide();
+}
 try{ console.info("[catálogo] versión " + VERSION_CATALOGO); }catch(e){}
 
 // Días que dura el cartel "Nuevo" desde que se agregó el producto (FECHA_ALTA).
@@ -1239,8 +1281,7 @@ function abrirQuickView(producto, actualizarUrl){
 
     if(actualizarUrl) actualizarURLProducto(producto);
 
-    const modal = bootstrap.Modal.getOrCreateInstance(document.getElementById("quickViewModal"));
-    modal.show();
+    mostrarModal(document.getElementById("quickViewModal"));
 }
 
 /**
@@ -1549,8 +1590,7 @@ window.addEventListener("popstate", function(){
     const codigoParam = new URLSearchParams(window.location.search).get("producto");
 
     if(!codigoParam){
-        const modal = bootstrap.Modal.getInstance(document.getElementById("quickViewModal"));
-        if(modal) modal.hide();
+        ocultarModal(document.getElementById("quickViewModal"));
         return;
     }
 
@@ -1640,8 +1680,7 @@ document.getElementById("qv-agregar").addEventListener("click", function(){
 
     agregarAlCarrito(qvProductoActual, cantidad, qvColorSeleccionado, imagenActual);
 
-    const modal = bootstrap.Modal.getInstance(document.getElementById("quickViewModal"));
-    if(modal) modal.hide();
+    ocultarModal(document.getElementById("quickViewModal"));
 });
 
 /**
@@ -2234,9 +2273,7 @@ function abrirCarrito(){
     btnCheckout.disabled = estado.carrito.length === 0;
 
     const modalElement = document.getElementById("cartModal");
-    const modal = bootstrap.Modal.getOrCreateInstance(modalElement);
-
-    modal.show();
+    mostrarModal(modalElement);
 
     if(estado.carrito.length > 0) prepararServidorParaPedido();
 }
@@ -2540,14 +2577,14 @@ function mostrarPedidoRecibido(datos){
         avisoPago.textContent = "No pudimos abrir el pago online (" + datos.errorPago.replace(/\.$/, "") + "). Coordiná el pago por WhatsApp.";
     }
     document.getElementById("prVerEstado").onclick = () => {
-        bootstrap.Modal.getInstance(document.getElementById("pedidoRecibidoModal"))?.hide();
+        ocultarModal(document.getElementById("pedidoRecibidoModal"));
         abrirConsultaPedido();
         setTimeout(() => {
             const id = document.getElementById("consultaPedidoId"), dni = document.getElementById("consultaDni");
             if(id) id.value = datos.pedidoId; if(dni) dni.value = datos.dni || "";
         }, 350);
     };
-    bootstrap.Modal.getOrCreateInstance(document.getElementById("pedidoRecibidoModal")).show();
+    mostrarModal(document.getElementById("pedidoRecibidoModal"));
 }
 
 /** Puts the checkout button into its "sending" state: spinner, disabled, locked */
@@ -2693,7 +2730,7 @@ async function procesarRetornoDePago(){
     if(!dni){ try{ dni = (JSON.parse(localStorage.getItem(CLAVE_DATOS_CLIENTE) || "{}") || {}).clienteDni || ""; }catch(e){} }
 
     const modalEl = document.getElementById("pagoResultadoModal");
-    if(!modalEl || typeof bootstrap === "undefined") return;
+    if(!modalEl) return;
     const icono = document.getElementById("pagoResIcono");
     const titulo = document.getElementById("pagoResultadoTitulo");
     const texto = document.getElementById("pagoResTexto");
@@ -2701,7 +2738,7 @@ async function procesarRetornoDePago(){
     const btnWhatsapp = document.getElementById("pagoResWhatsapp");
     document.getElementById("pagoResNumero").textContent = pedidoId;
     document.getElementById("pagoResVerEstado").onclick = () => {
-        bootstrap.Modal.getInstance(modalEl)?.hide();
+        ocultarModal(modalEl);
         abrirConsultaPedido();
         setTimeout(() => {
             const id = document.getElementById("consultaPedidoId"), d = document.getElementById("consultaDni");
@@ -2718,7 +2755,7 @@ async function procesarRetornoDePago(){
         else btnWhatsapp.classList.add("d-none");
     };
     mostrar("pendiente", "Verificando tu pago…", "Estamos confirmando el pago con " + (NOMBRE_METODO_PAGO[pendiente.metodo] || "el medio de pago") + ". Esto puede tardar unos segundos.", false);
-    bootstrap.Modal.getOrCreateInstance(modalEl).show();
+    mostrarModal(modalEl);
 
     if(!dni){
         mostrar("pendiente", "Volviste del pago", "Para ver si el pago se acreditó, consultá el estado del pedido con tu DNI.", false);
@@ -3038,8 +3075,7 @@ Subtotal del pedido: $${formatearPrecio(subtotalPedido)}
         document.getElementById("cart-total").innerText = "0";
 
         const modalElement = document.getElementById("cartModal");
-        const modal = bootstrap.Modal.getInstance(modalElement);
-        if(modal) modal.hide();
+        ocultarModal(modalElement);
 
         // Recién ahora hace falta el número de WhatsApp: si la configuración
         // todavía estaba cargando, se espera acá (en paralelo con el envío).
@@ -3648,8 +3684,7 @@ async function descargarCatalogoPDF(){
 
 function abrirConsultaPedido() {
   resetConsultaPedido();
-  const modal = bootstrap.Modal.getOrCreateInstance(document.getElementById("modalConsultaPedido"));
-  modal.show();
+  mostrarModal(document.getElementById("modalConsultaPedido"));
   setTimeout(() => document.getElementById("consultaPedidoId").focus(), 300);
 }
 
