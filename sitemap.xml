@@ -2,13 +2,13 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://casaluma9.github.io/casaluma/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/categoria/bazar/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>
@@ -68,7 +68,7 @@
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/categoria/jugueteria/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>
@@ -86,7 +86,7 @@
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/categoria/navidad/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>
@@ -104,13 +104,13 @@
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/categoria/termicos/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/categoria/verano/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>
@@ -254,37 +254,43 @@
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/2002826912985-mi-primer-cocina-gigante-90-cm-alto/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/2003207309813-excavadoras-duravit-chico/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/2008783440288-diamont/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/6902436876089-dinos-x4-desarmables/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/5022840248201-dinosaurio-que-muerde/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/7793437456009-disfras-unicornio/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://casaluma9.github.io/casaluma/producto/2004831257846-guitarra-madera-42cm/</loc>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -368,85 +374,73 @@
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/6939585808807-marcador-triangular-x12/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/7792435007244-masa-en-balde-duravit/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/2007196875366-megafono/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/7798121287822-mini-volcador-jugar/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/2002936695426-muneca-flaca-en-caja/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/7450077061283-muneca-sirena-blister/</loc>
-    <lastmod>2026-12-22</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://casaluma9.github.io/casaluma/producto/7751079248420-muneca-tiny-doll/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/6965823721126-numeros-imantados/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/2003460361085-pelota-boca-river-n5/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/2008272397154-pelota-de-tenis-x3/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/2008132582010-pelota-n2/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/7453105002357-pinturita-dino-bebe/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/2026040824168-pinturita-stich-carterita/</loc>
-    <lastmod>2026-12-12</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://casaluma9.github.io/casaluma/producto/7453077209174-pinturita-unicornio/</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -494,43 +488,43 @@
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/4635689263147-pistola-lanza-dardo-dino/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/2000988740835-pizarra-de-pie-gr-90-cm/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/5022849919423-pizarra-magica-neon/</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/2000378615620-pizarra-magica-la-bubu/</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/7450077054001-robot-transformer/</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/7751079257927-set-pinturitas-cartera/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/2000556847140-set-limpieza-c-balde/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -620,79 +614,73 @@
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/2003148933993-yenga-mediano-liso-45-pcs/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/PRD-1786464898299-bolitas-x100/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/7450077149820-set-patitos/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/PRD-1786582355772-bolitas-x50unidades/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/PRD-1786582382163-bolon-x25unidades/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/PRD-1786582409156-bolitas-lechera-x50unidades/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/PRD-1786583632586-balde-de-bloques-x60pcs/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/PRD-1786625805256-balde-de-bloques-x240pcs/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/PRD-1786632196438-pelota-de-futbol-argentina-n5/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/PRD-1786633198373-juego-de-mate-c-pava/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/7453077227888-muneca-tiny-c-vestido/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/6456001072968-avion-a-friccion-bolsa-40-cm/</loc>
-    <lastmod>2026-12-12</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://casaluma9.github.io/casaluma/producto/7450077051444-espada-y-escudo/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -830,43 +818,37 @@
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/PRD-1787928923266-peluche-palta-mediano/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/PRD-1787929079475-peluche-capi-mediano-35cm/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/PRD-1787929162377-peluche-labubu-mediano-35cm/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/PRD-1787929246525-peluche-labubu-chico/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/5022840645314-tren-para-armar/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/6920567921010-alfombra-goma-eva/</loc>
-    <lastmod>2026-12-22</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://casaluma9.github.io/casaluma/producto/7798052582072-burbujero-x6/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -962,37 +944,43 @@
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/PRD-1792444998637-804-llavero-fluorescente-labubu/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/PRD-1792448441090-563-moto-de-metal-a-friccion-c-sonido/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/7450077117577-triciclo-metalico/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/PRD-1792615274632-bleyblade-en-caja/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/PRD-1792676565390-190-auto-control-batman/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/PRD-1793220296124-526-estacion-3-niveles/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://casaluma9.github.io/casaluma/producto/PRD-1793812959673-diamont-stitch/</loc>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -1190,43 +1178,37 @@
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/7450077142135-set-bijouterie-tiny/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/7453077222920-masa-alcancia-honguito-c-acc/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/7450077091976-masa-alcancia-bichito-de-luz/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/7450077084428-burbujero-a-pila-tiny-c-glitter/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/7453077227963-burbujero-a-pila-bubble-toygun/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/7450077063829-caja-registradora/</loc>
-    <lastmod>2026-12-12</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://casaluma9.github.io/casaluma/producto/7450077119366-juego-bingo-x48-cartones/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -1316,61 +1298,61 @@
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/6924210924984-tanque-c-luz-y-sonido/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/6926250761147-rifle-c-lanza-dardo-y-bolitas-de-gel-no-necesita-pila/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/7453105008816-auto-a-control-eco/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/7453077242126-dino-a-pila-lanza-dardo-triceratops-c-sonido/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/7450077134710-muneco-kevin/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/7450077126258-auto-rally-monster-a-control/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/7453077200157-pinturita-corona-ch/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/7453077200140-pinturita-mariposa-ch/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/7450077134901-pinturita-c-anillos/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/7450077084107-pinturita-buho-tiny/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -1550,43 +1532,37 @@
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/2420260571573-burbujero-tiburon-a-pila/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/2026010824006-burbujero-c-luz-y-sonido-personajes/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/%5DC12026040824019-rompecabeza-500-pcs/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/720665915685-pizarra-magica-tablet-lcd-12/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/7792435004120-banco-de-herramientas-duravit-50x40cm/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/7792435002041-constructor-x2-duravit-54cm/</loc>
-    <lastmod>2026-12-22</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://casaluma9.github.io/casaluma/producto/7792435007091-masas-x10-duravit/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -1622,7 +1598,7 @@
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/6933310988741-autos-f1-c-lanzador/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -1652,115 +1628,109 @@
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/6925250713194-lanza-agua-chico-en-bolsa-27cm/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/7706015677000-antiparras/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/6920388613026-bote-bebe-c-piecitos-66-5x63cm/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/6920388667029-aro-salvavidas-60cm-5-10/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/6920388661904-aro-salvavidas-60cm-4-8/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/6920388695961-aro-salvavidas-animales-63cm-4-8/</loc>
-    <lastmod>2026-12-20</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://casaluma9.github.io/casaluma/producto/6920388667036-aro-salvavidas-pez-79cm-3-6/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/6920388600088-aro-salvavidas-animales-55cm-4-8/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/7705000578148-bracitos-inflables-15cm/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/6926799213886-bracitos-caja-25cm-x-15cm/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/6920388616928-bracitos-inflables-30cm-6-12/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/6920388697354-bracitos-inflables-22cm-3-6/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/6920388667227-bracitos-dinosairio-23cm-3-6/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/6926799213893-chaleco-inflable-3-6anos/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/6926799211745-pelota-inflable-de-playa-50cm/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/6926799211738-pelota-inflable-de-playa-40cm/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/6920388667289-pelota-inflable-playa-panda-40cm/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/6920388667067-pelota-inflable-playa-40cm/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/6920388619073-pileta-3-aros-fondo-animado-70x20xm/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -1892,55 +1862,49 @@
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/7706071173966-set-de-buceo-30cm/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/7798141993802-balde-castillo-c-pala-y-rastrillo/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/7798141993901-balde-c-pala-y-rastrillo/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/7798141993918-balde-c-cernidor-c-pala-y-rastrillo/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/7798141993925-balde-c-regadera-rastrillo-y-pala/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/7797076016303-balde-playa-c-pala-y-rastrillo-luni/</loc>
-    <lastmod>2026-12-21</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://casaluma9.github.io/casaluma/producto/7798148730875-tejos-plastico/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/7798141993949-balde-c-molino/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/7798141994502-lanza-agua-30cm/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -2660,19 +2624,19 @@
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/6906570105593-rosa-cono-en-caja/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/6929668878506-set-moldes-desmontables-x3-pcs/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/6589124758126-inflador-de-pie-doble-piston-54cm/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -3164,43 +3128,43 @@
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/6512913788742-mate-listo-liso-750ml-solo-rosa/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/DO22-vaso-termico-c-parlante-afa/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/6955682143290-taza-batidora-420ml/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/1780998104209-botella-sport-c-disenos-750ml/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/6976424772530-vaso-termico-pico-silicona/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/6982026000018-kit-terere-termolar-c-mate-2500ml/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/6982026000063-kit-terere-mate-y-yerbera-2500ml/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -3368,7 +3332,7 @@
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/PRD-1787331751822-llavero-peluche/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -3662,31 +3626,31 @@
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/6800880065120-cortina-de-luces-led-pino-calida-3x0-6-m/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/6950260403223-boas-verde-fina-2-metros/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/7790780146885-anteojos-cuernos-de-reno/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/7790780146878-anteojos-2027/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/7790780126412-anteojos-fantasia-navidenos/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -3728,67 +3692,61 @@
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/7790780128294-cinta-navidena-2-5cm-x-2-7-m/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/7790780128270-cinta-navidena-6cm-x-2-7-m/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/10635-doctores-a-domicilio-infantil/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/10619-mi-tienda-de-bijouterie-infantil/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/20204-banco-de-trabajo-mis-primero-trabajos/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/10640-estacion-de-primeros-auxilios/</loc>
-    <lastmod>2026-12-22</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://casaluma9.github.io/casaluma/producto/10641-estacion-de-bomberos/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/304-juego-de-playa-4-moldes-pala-y-rastrillo/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/307-balde-c-pala-y-manopla/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/309-balde-c-pala-y-rastrillo/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/311312318-balde-grande-c-pala-y-rastrillo-grande/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -3800,19 +3758,19 @@
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/7792508114923-farol-led/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/7792508114909-farol-led/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/7792508114916-farol-led/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -3867,12 +3825,6 @@
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/7450077060460-juego-de-agua-avengers/</loc>
     <lastmod>2026-12-22</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://casaluma9.github.io/casaluma/producto/6926060316926-pistola-de-agua-grande-70cm/</loc>
-    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -4040,7 +3992,7 @@
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/6940361235441-masas-moldeables-x8-colores/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -4052,7 +4004,7 @@
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/6922100503189-burbujero-a-pila-unicornio/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -4064,31 +4016,25 @@
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/8412131603227-squishy-queso/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/PRD-1796844148031-682-squishy-helado-cubierto-con-cera/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/PRD-1796844468569-966-squishy-chocolate-cubierto-con-cera/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/7450077142500-pinturita-c-vaso-tiny/</loc>
-    <lastmod>2026-12-22</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://casaluma9.github.io/casaluma/producto/7751079257958-set-maquillaje-valija-caja/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -4154,37 +4100,37 @@
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/PRD-1797287066708-peluche-k-pop-con-sonido-43cm/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/6933311004532-auto-metal-x5/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/6933310990560-soldados-en-bolsa-c-vehiculos/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/6902026121360-animales-marinos-x10pcs/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/PRD-1797440213751-pistola-balin-12cm/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/6956781047052-tren-a-pila-13pcs/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -4196,7 +4142,7 @@
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/6922520014500-pesca-magic-cangrejo-gr/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -4214,13 +4160,13 @@
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/6973334045358-pistola-burbujero/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/6926250101905-pistola-de-hidrogel-en-bolsa/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -4238,7 +4184,7 @@
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/PRD-1797528871218-423-pelela/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -4274,31 +4220,31 @@
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/PRD-1797551529609-526-peluche-stich-que-respira-en-caja/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/PRD-1797551697260-296-peluche-snoopy-que-respira/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/PRD-1797551861922-699-billeteras-cuadros/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/6925388904211-bebe-c-accesorios-little-baby-c-sonido/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/6925388904235-muneca-c-accesorios-36cm/</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -4340,49 +4286,43 @@
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/7794576007152-bebe-gateador-30-cm/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/7793437408701-stickers-luminosos-adhesivos/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/7793437215064-roller-4-ruedas-talle-s-29-al-33/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/7793437313548-2-paletas-de-ping-pong-3-pelotas/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/7793438216695-monopatin-c-3-ruedas-con-luz/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/7793438216725-monopatin-3-ruedas-edad-desde-3-a-5-anos/</loc>
-    <lastmod>2026-12-22</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://casaluma9.github.io/casaluma/producto/7793438216688-monopatin-3-ruedas-c-luces-hasta-7-anos/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/7793438216718-monopatin-3-ruedas-de-3-a-5-anos/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -4394,7 +4334,7 @@
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/PRD-1797693027155-213-camion-new-plast/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -4406,13 +4346,19 @@
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/PRD-1797945178048-958-autitos-jugar-x1/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/6900005123848-diario-intimo-unicornio-c-candado/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://casaluma9.github.io/casaluma/producto/6933310978582-dino-x6-bolsa/</loc>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -4430,7 +4376,7 @@
   </url>
   <url>
     <loc>https://casaluma9.github.io/casaluma/producto/PRD-1797975692297-avion-dron/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
