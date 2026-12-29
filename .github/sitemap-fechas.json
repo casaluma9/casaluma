@@ -2,12 +2,12 @@
  "_LEEME": "Lo usa generar-sitemap.js para que lastmod sea la fecha real del último cambio de cada página. No editar.",
  "urls": {
   "https://casaluma9.github.io/casaluma/": {
-   "huella": "1eb5668b87df5f2991b2",
-   "fecha": "2026-12-28"
+   "huella": "f2461026a8de379cd6fb",
+   "fecha": "2026-12-29"
   },
   "https://casaluma9.github.io/casaluma/categoria/bazar/": {
-   "huella": "7af79ef4ab6b1e7d07c1",
-   "fecha": "2026-12-28"
+   "huella": "8483c2cdf162df15e9b1",
+   "fecha": "2026-12-29"
   },
   "https://casaluma9.github.io/casaluma/categoria/bolsos-y-mochilas/": {
    "huella": "aa0d9863e48c5029e2c2",
@@ -38,20 +38,20 @@
    "fecha": "2026-12-12"
   },
   "https://casaluma9.github.io/casaluma/categoria/juego-de-mesa/": {
-   "huella": "d53268c0d922be9f62df",
-   "fecha": "2026-12-18"
+   "huella": "ff5c6d36cc988f49ed55",
+   "fecha": "2026-12-29"
   },
   "https://casaluma9.github.io/casaluma/categoria/juegos-artificiales/": {
-   "huella": "7bdb9a03b5c7670a31e2",
-   "fecha": "2026-12-12"
+   "huella": "41e35d14866a7112d924",
+   "fecha": "2026-12-29"
   },
   "https://casaluma9.github.io/casaluma/categoria/jugueteria/": {
-   "huella": "2e9ce623b78adba6b530",
-   "fecha": "2026-12-28"
+   "huella": "2a6548f197b7c8813c83",
+   "fecha": "2026-12-29"
   },
   "https://casaluma9.github.io/casaluma/categoria/libreria/": {
-   "huella": "edd210403462a97cd1b3",
-   "fecha": "2026-12-21"
+   "huella": "29ab1ae0bf8580133147",
+   "fecha": "2026-12-29"
   },
   "https://casaluma9.github.io/casaluma/categoria/mates/": {
    "huella": "085da12167a4af81da5e",
@@ -70,12 +70,12 @@
    "fecha": "2026-12-12"
   },
   "https://casaluma9.github.io/casaluma/categoria/termicos/": {
-   "huella": "0de7ea5365e413216317",
-   "fecha": "2026-12-28"
+   "huella": "b7e7efeca7a87a7c266a",
+   "fecha": "2026-12-29"
   },
   "https://casaluma9.github.io/casaluma/categoria/verano/": {
-   "huella": "5ab09ff244dc584422bf",
-   "fecha": "2026-12-28"
+   "huella": "3dfd31f7c0c62819b3e3",
+   "fecha": "2026-12-29"
   },
   "https://casaluma9.github.io/casaluma/categoria/yerberas/": {
    "huella": "37d95ddf5d9dc3f23df3",
@@ -178,8 +178,8 @@
    "fecha": "2026-12-27"
   },
   "https://casaluma9.github.io/casaluma/producto/1796308166148-globo-aerostatico/": {
-   "huella": "52f304326e4f3f31f437",
-   "fecha": "2026-12-12"
+   "huella": "5cd2cf860c2651ce2ea7",
+   "fecha": "2026-12-29"
   },
   "https://casaluma9.github.io/casaluma/producto/195027-mascara-del-hombre-arana-c-ojos-led-moviles-emgomado/": {
    "huella": "4df55dbd8bc6c6676ca7",
@@ -190,8 +190,8 @@
    "fecha": "2026-12-12"
   },
   "https://casaluma9.github.io/casaluma/producto/2000200531876-lunchera-termica/": {
-   "huella": "d944026eb761a21573b4",
-   "fecha": "2026-12-21"
+   "huella": "94c760946c57a7ec6222",
+   "fecha": "2026-12-29"
   },
   "https://casaluma9.github.io/casaluma/producto/2000335538252-bombilla-acero-pico-loro-chata/": {
    "huella": "2dbe39139fa44426482a",
@@ -230,8 +230,8 @@
    "fecha": "2026-12-19"
   },
   "https://casaluma9.github.io/casaluma/producto/2001416183118-camioneta-hilux-metal-caja/": {
-   "huella": "ca00f02b1b0e4ba678fa",
-   "fecha": "2026-12-18"
+   "huella": "61d811b2ead716e9a4f6",
+   "fecha": "2026-12-29"
   },
   "https://casaluma9.github.io/casaluma/producto/2001629746100-crybaby-sorpresa-en-caja/": {
    "huella": "3e98a98d69f5ff70b87b",
@@ -302,8 +302,8 @@
    "fecha": "2026-12-28"
   },
   "https://casaluma9.github.io/casaluma/producto/2004187367671-auto-metal-11cm/": {
-   "huella": "24dfe9f4131feea605b7",
-   "fecha": "2026-12-18"
+   "huella": "a7b0ef9bcd29342729d5",
+   "fecha": "2026-12-29"
   },
   "https://casaluma9.github.io/casaluma/producto/2004307252719-marcador-doble-punta-x168/": {
    "huella": "671292e61c6aa476d534",
@@ -334,8 +334,8 @@
    "fecha": "2026-12-20"
   },
   "https://casaluma9.github.io/casaluma/producto/2005259407288-vaso-c-sorbete-argentina-450ml/": {
-   "huella": "257e253822c9dbb1d88b",
-   "fecha": "2026-12-12"
+   "huella": "708cc154ae39493f1259",
+   "fecha": "2026-12-29"
   },
   "https://casaluma9.github.io/casaluma/producto/2005416357302-termo-c-mate-1-200ml/": {
    "huella": "0800e8064b62f2fe852b",
@@ -346,8 +346,8 @@
    "fecha": "2026-12-12"
   },
   "https://casaluma9.github.io/casaluma/producto/2005585397901-auto-cars-bolsa/": {
-   "huella": "a087cb2c482c5b024fb5",
-   "fecha": "2026-12-27"
+   "huella": "79da2ea70523b7c8860f",
+   "fecha": "2026-12-29"
   },
   "https://casaluma9.github.io/casaluma/producto/2005588134961-slime-c-dinos/": {
    "huella": "9307d86cd999f70e1417",
@@ -390,8 +390,8 @@
    "fecha": "2026-12-12"
   },
   "https://casaluma9.github.io/casaluma/producto/2007196875366-megafono/": {
-   "huella": "d064cd68f461b6dc9e13",
-   "fecha": "2026-12-28"
+   "huella": "f3029d706acd158c82f6",
+   "fecha": "2026-12-29"
   },
   "https://casaluma9.github.io/casaluma/producto/2007392696383-set-mate-mama-blanco-bolsa/": {
    "huella": "fc5cd2a05f97c48ddf28",
@@ -402,16 +402,16 @@
    "fecha": "2026-12-20"
   },
   "https://casaluma9.github.io/casaluma/producto/2007722167538-cinta-ancha/": {
-   "huella": "a79de790d80655e68e2f",
-   "fecha": "2026-12-12"
+   "huella": "c93fa90709019a977346",
+   "fecha": "2026-12-29"
   },
   "https://casaluma9.github.io/casaluma/producto/2007752217043-taza-negra-mama-dorado/": {
    "huella": "d25e99aab6034ba5bde5",
    "fecha": "2026-12-12"
   },
   "https://casaluma9.github.io/casaluma/producto/2007872987406-auto-de-metal-a-friccion-c-sonido/": {
-   "huella": "d0db6a5188038092e8fb",
-   "fecha": "2026-12-19"
+   "huella": "e287b99f092c4dde65b2",
+   "fecha": "2026-12-29"
   },
   "https://casaluma9.github.io/casaluma/producto/2007954754261-juego-de-damas-bolsa/": {
    "huella": "d2292178b00890ee799a",
@@ -422,12 +422,12 @@
    "fecha": "2026-12-12"
   },
   "https://casaluma9.github.io/casaluma/producto/2008132582010-pelota-n2/": {
-   "huella": "d8ef8d5faad03477b0b2",
-   "fecha": "2026-12-24"
+   "huella": "e48675e32d71399ab71f",
+   "fecha": "2026-12-29"
   },
   "https://casaluma9.github.io/casaluma/producto/2008272397154-pelota-de-tenis-x3/": {
-   "huella": "c5043ae9194ab844637a",
-   "fecha": "2026-12-24"
+   "huella": "70d9e943cbb60c9c36a7",
+   "fecha": "2026-12-29"
   },
   "https://casaluma9.github.io/casaluma/producto/2008318894760-cinta-ancha-fragil/": {
    "huella": "795183dcef4e686601c0",
@@ -526,12 +526,12 @@
    "fecha": "2026-12-28"
   },
   "https://casaluma9.github.io/casaluma/producto/2026011424126-juego-del-basta/": {
-   "huella": "e68be0b80391ea19dc9e",
-   "fecha": "2026-12-22"
+   "huella": "bedbfc3c531ec3d3a19c",
+   "fecha": "2026-12-29"
   },
   "https://casaluma9.github.io/casaluma/producto/2026040824168-pinturita-stich-carterita/": {
-   "huella": "d7be8f025ebb30548a02",
-   "fecha": "2026-12-24"
+   "huella": "5ef5a2cd653fed09428c",
+   "fecha": "2026-12-29"
   },
   "https://casaluma9.github.io/casaluma/producto/2026042224102-laboratorio-slime-monster/": {
    "huella": "d6eb62558d6f6b46f997",
@@ -650,8 +650,8 @@
    "fecha": "2026-12-28"
   },
   "https://casaluma9.github.io/casaluma/producto/5022840546659-bebe-en-caja-c-ropa/": {
-   "huella": "ce7b9bb2c339b9434e9b",
-   "fecha": "2026-12-27"
+   "huella": "356e5173d27e87e4c75b",
+   "fecha": "2026-12-29"
   },
   "https://casaluma9.github.io/casaluma/producto/5022840645161-auto-deportivo-a-control-remoto/": {
    "huella": "c6ec7bcdaf69c0a7b317",
@@ -678,12 +678,12 @@
    "fecha": "2026-12-22"
   },
   "https://casaluma9.github.io/casaluma/producto/5658565430180-botella-termica-sport-750ml-c-diseno-luo/": {
-   "huella": "9bdca4bfa02634620af9",
-   "fecha": "2026-12-18"
+   "huella": "5f33ccd0fe46a5f1f375",
+   "fecha": "2026-12-29"
   },
   "https://casaluma9.github.io/casaluma/producto/5901234123457-carta-uno/": {
-   "huella": "f13694b3955defe50d1d",
-   "fecha": "2026-12-18"
+   "huella": "966fa4d3921c0af0422a",
+   "fecha": "2026-12-29"
   },
   "https://casaluma9.github.io/casaluma/producto/601202023752-set-mate-mama-corazon-c-packaging/": {
    "huella": "bad551f91680380eb9dd",
@@ -694,8 +694,8 @@
    "fecha": "2026-12-21"
   },
   "https://casaluma9.github.io/casaluma/producto/6111301271175-inflador-de-mano-en-caja-29cm/": {
-   "huella": "ee4b181650b2151f7e9b",
-   "fecha": "2026-12-12"
+   "huella": "887eb34107b6c2cb91e2",
+   "fecha": "2026-12-29"
   },
   "https://casaluma9.github.io/casaluma/producto/6116-muneca-k-pop-articulada-con-sonido/": {
    "huella": "2b870be5c413d70f8b28",
@@ -722,8 +722,8 @@
    "fecha": "2026-12-28"
   },
   "https://casaluma9.github.io/casaluma/producto/6512773780787-botella-termica-sport-500ml-dicoe/": {
-   "huella": "f66d1649431a27a1e90c",
-   "fecha": "2026-12-20"
+   "huella": "191e09e2b819aece6580",
+   "fecha": "2026-12-29"
   },
   "https://casaluma9.github.io/casaluma/producto/6512903749792-termo-media-manija-river-1l/": {
    "huella": "de0d25c2942dc378762b",
@@ -734,8 +734,8 @@
    "fecha": "2026-12-28"
   },
   "https://casaluma9.github.io/casaluma/producto/6512944989242-termo-system-c-mate-diseno-1-2ml/": {
-   "huella": "85924da85013956a669c",
-   "fecha": "2026-12-20"
+   "huella": "4beea7cc21e9e899d323",
+   "fecha": "2026-12-29"
   },
   "https://casaluma9.github.io/casaluma/producto/6589124758126-inflador-de-pie-doble-piston-54cm/": {
    "huella": "23208583b71fa7779f6c",
@@ -838,36 +838,28 @@
    "fecha": "2026-12-22"
   },
   "https://casaluma9.github.io/casaluma/producto/6920268156032-muneca-coreanas-articuladas/": {
-   "huella": "1feffa46e0f25c2059ad",
-   "fecha": "2026-12-12"
+   "huella": "55886c4943e7dbbb4c11",
+   "fecha": "2026-12-29"
   },
   "https://casaluma9.github.io/casaluma/producto/6920388605830-bote-bebe-69x69cm/": {
    "huella": "16ee3f2762e80453618b",
    "fecha": "2026-12-25"
   },
   "https://casaluma9.github.io/casaluma/producto/6920388606134-ballena-inflable-135x73cm/": {
-   "huella": "9d691ea6f64fc4f518bc",
-   "fecha": "2026-12-27"
-  },
-  "https://casaluma9.github.io/casaluma/producto/6920388607087-foca-inflable-108x83cm/": {
-   "huella": "d224f6695ea45ed32011",
-   "fecha": "2026-12-27"
-  },
-  "https://casaluma9.github.io/casaluma/producto/6920388607094-cocodrilo-inflable-139x23cm/": {
-   "huella": "9976f317c95b11fc6891",
-   "fecha": "2026-12-28"
+   "huella": "66870493a13a1588668e",
+   "fecha": "2026-12-29"
   },
   "https://casaluma9.github.io/casaluma/producto/6920388613026-bote-bebe-c-piecitos-66-5x63cm/": {
-   "huella": "4971de30f85ef6cd1e05",
-   "fecha": "2026-12-26"
+   "huella": "a289ca086e367d697f39",
+   "fecha": "2026-12-29"
   },
   "https://casaluma9.github.io/casaluma/producto/6920388616928-bracitos-inflables-30cm-6-12/": {
    "huella": "00734a86021b3904a0dd",
    "fecha": "2026-12-24"
   },
   "https://casaluma9.github.io/casaluma/producto/6920388618922-punching-ball-animales-inflable-90cm/": {
-   "huella": "023afcd12cfab4a19a09",
-   "fecha": "2026-12-28"
+   "huella": "3442c8f57ad05ef6699f",
+   "fecha": "2026-12-29"
   },
   "https://casaluma9.github.io/casaluma/producto/6920388619073-pileta-3-aros-fondo-animado-70x20xm/": {
    "huella": "a98d9e309025fc23564e",
@@ -886,24 +878,20 @@
    "fecha": "2026-12-26"
   },
   "https://casaluma9.github.io/casaluma/producto/6920388662260-moto-inflable-de-agua-91cm-3/": {
-   "huella": "ab7f3042317952b6a0d7",
-   "fecha": "2026-12-19"
+   "huella": "5c784b3815826323d275",
+   "fecha": "2026-12-29"
   },
   "https://casaluma9.github.io/casaluma/producto/6920388662444-punching-ball-animales-inflable-80x32cm/": {
-   "huella": "2d3db337069921fd2ae9",
-   "fecha": "2026-12-28"
+   "huella": "68aa71fc6295dd822fb1",
+   "fecha": "2026-12-29"
   },
   "https://casaluma9.github.io/casaluma/producto/6920388663069-tabla-de-surf-inflable-150x53cm/": {
    "huella": "84d3fb57b51c73d8edd3",
    "fecha": "2026-12-22"
   },
   "https://casaluma9.github.io/casaluma/producto/6920388666879-dinosaurio-inflable-102x63cm/": {
-   "huella": "d955019a79b306fcdae4",
-   "fecha": "2026-12-19"
-  },
-  "https://casaluma9.github.io/casaluma/producto/6920388667029-aro-salvavidas-60cm-5-10/": {
-   "huella": "f014548242643e740ef6",
-   "fecha": "2026-12-26"
+   "huella": "a67449cb52d7a4d45869",
+   "fecha": "2026-12-29"
   },
   "https://casaluma9.github.io/casaluma/producto/6920388667067-pelota-inflable-playa-40cm/": {
    "huella": "db46040bd56354d2ebab",
@@ -918,12 +906,12 @@
    "fecha": "2026-12-24"
   },
   "https://casaluma9.github.io/casaluma/producto/6920388667487-punching-ball-animales-inflable-82x26cm/": {
-   "huella": "58db5d0cd93961985e4f",
-   "fecha": "2026-12-28"
+   "huella": "efe901ca9bbe3b5e02a7",
+   "fecha": "2026-12-29"
   },
   "https://casaluma9.github.io/casaluma/producto/6920388685498-rinoceronte-inflable-127x64cm/": {
-   "huella": "cac0c5a23f3b16116246",
-   "fecha": "2026-12-28"
+   "huella": "11b411e0024ce5fdbc15",
+   "fecha": "2026-12-29"
   },
   "https://casaluma9.github.io/casaluma/producto/6920388695961-aro-salvavidas-animales-63cm-4-8/": {
    "huella": "7437f0ae94d0addb5d54",
@@ -954,12 +942,12 @@
    "fecha": "2026-12-22"
   },
   "https://casaluma9.github.io/casaluma/producto/6920567930807-piso-goma-eva-x26pcs/": {
-   "huella": "8d2024247c365c582ea9",
-   "fecha": "2026-12-22"
+   "huella": "392ea51c3edb5d06e0c5",
+   "fecha": "2026-12-29"
   },
   "https://casaluma9.github.io/casaluma/producto/6920567930814-piso-goma-eva-numeros/": {
-   "huella": "0652fdb5be79326cde4d",
-   "fecha": "2026-12-22"
+   "huella": "c79dac6a4d80acbc436a",
+   "fecha": "2026-12-29"
   },
   "https://casaluma9.github.io/casaluma/producto/6920567930821-piso-goma-eva-formas-9pcs/": {
    "huella": "d3f64f6b734c0e674356",
@@ -970,8 +958,8 @@
    "fecha": "2026-12-22"
   },
   "https://casaluma9.github.io/casaluma/producto/6920567930869-piso-goma-eva-x36pcs/": {
-   "huella": "d754f0915b50817f6f3d",
-   "fecha": "2026-12-27"
+   "huella": "669d5b05d2bebea742ed",
+   "fecha": "2026-12-29"
   },
   "https://casaluma9.github.io/casaluma/producto/6920567930944-piso-goma-eva-x6pcs-5-modelos/": {
    "huella": "a41dcca8443bf57a232d",
@@ -984,10 +972,6 @@
   "https://casaluma9.github.io/casaluma/producto/6920567932221-piso-goma-eva-x9-pcs-5-modelos/": {
    "huella": "62ddcb1e0ca9c1b72a8b",
    "fecha": "2026-12-27"
-  },
-  "https://casaluma9.github.io/casaluma/producto/6921254911086-cepillo-de-pelo-de-madera/": {
-   "huella": "3a1e7c3054ed4091dcf7",
-   "fecha": "2026-12-12"
   },
   "https://casaluma9.github.io/casaluma/producto/6922100503189-burbujero-a-pila-unicornio/": {
    "huella": "85b6b6928086598e85c3",
@@ -1006,16 +990,16 @@
    "fecha": "2026-12-24"
   },
   "https://casaluma9.github.io/casaluma/producto/6925190967978-pistola-lanza-agua-chica-17cm/": {
-   "huella": "5141bf7fa3c9f3bdbd2b",
-   "fecha": "2026-12-22"
+   "huella": "8f45674c9b5568054942",
+   "fecha": "2026-12-29"
   },
   "https://casaluma9.github.io/casaluma/producto/6925241414673-bloques-magneticos-x42pcs/": {
    "huella": "ab84600087f16c727cfe",
    "fecha": "2026-12-22"
   },
   "https://casaluma9.github.io/casaluma/producto/6925250713194-lanza-agua-chico-en-bolsa-27cm/": {
-   "huella": "d0b6a73fc2449007784d",
-   "fecha": "2026-12-26"
+   "huella": "093a14882873cbf9bc15",
+   "fecha": "2026-12-29"
   },
   "https://casaluma9.github.io/casaluma/producto/6925388904211-bebe-c-accesorios-little-baby-c-sonido/": {
    "huella": "2d4839dc024469ac469c",
@@ -1078,12 +1062,12 @@
    "fecha": "2026-12-25"
   },
   "https://casaluma9.github.io/casaluma/producto/6926799203078-colchon-inflable-twin-191x99cm/": {
-   "huella": "b519896e90f483affa1f",
-   "fecha": "2026-12-28"
+   "huella": "a23c5ca6dec984be82c5",
+   "fecha": "2026-12-29"
   },
   "https://casaluma9.github.io/casaluma/producto/6926799203085-colchon-inflable-1-plaza-191x73cm/": {
-   "huella": "d3e647a79e10b8858a54",
-   "fecha": "2026-12-28"
+   "huella": "993d675a90c536af34b8",
+   "fecha": "2026-12-29"
   },
   "https://casaluma9.github.io/casaluma/producto/6926799211738-pelota-inflable-de-playa-40cm/": {
    "huella": "bd6379493ac3f15f0302",
@@ -1158,8 +1142,8 @@
    "fecha": "2026-12-24"
   },
   "https://casaluma9.github.io/casaluma/producto/6939585808807-marcador-triangular-x12/": {
-   "huella": "7d227db84960fc2b37dc",
-   "fecha": "2026-12-28"
+   "huella": "6b65fd850081d0baa9a4",
+   "fecha": "2026-12-29"
   },
   "https://casaluma9.github.io/casaluma/producto/6940079570582-lunchera-doble-piso-c-cubiertos-gr/": {
    "huella": "9e6d75af7f7501ecdf40",
@@ -1226,8 +1210,8 @@
    "fecha": "2026-12-12"
   },
   "https://casaluma9.github.io/casaluma/producto/6965251760582-hilo-de-colores-x12/": {
-   "huella": "d4219d950bcc38ca8471",
-   "fecha": "2026-12-12"
+   "huella": "72cff74198054d170310",
+   "fecha": "2026-12-29"
   },
   "https://casaluma9.github.io/casaluma/producto/6965823721126-numeros-imantados/": {
    "huella": "a4971d0457660c56b35c",
@@ -1262,16 +1246,16 @@
    "fecha": "2026-12-28"
   },
   "https://casaluma9.github.io/casaluma/producto/6977527730137-vaso-termico-720ml-c-correa/": {
-   "huella": "5e090d7dcccaa3063301",
-   "fecha": "2026-12-20"
+   "huella": "b52e1aef9fd3628f8ac4",
+   "fecha": "2026-12-29"
   },
   "https://casaluma9.github.io/casaluma/producto/6982026000063-kit-terere-mate-y-yerbera-2500ml/": {
    "huella": "93b3be7b75cc7a85ecac",
    "fecha": "2026-12-24"
   },
   "https://casaluma9.github.io/casaluma/producto/6986321566866-spinner-ball-c-luz/": {
-   "huella": "8de607b6afc4c8d23062",
-   "fecha": "2026-12-18"
+   "huella": "1838a56adf3959845323",
+   "fecha": "2026-12-29"
   },
   "https://casaluma9.github.io/casaluma/producto/6990010500048-taza-termica-600ml/": {
    "huella": "fe678825fab3708d8597",
@@ -1286,8 +1270,8 @@
    "fecha": "2026-12-22"
   },
   "https://casaluma9.github.io/casaluma/producto/7194611179644-juego-mate-c-bandeja/": {
-   "huella": "ec3c78e9dfbd4bd942c1",
-   "fecha": "2026-12-22"
+   "huella": "52dacc1477ed39fe5efa",
+   "fecha": "2026-12-29"
   },
   "https://casaluma9.github.io/casaluma/producto/7205222802361-bebes-dormilonas/": {
    "huella": "852a1fa024f06e52d4b5",
@@ -1346,16 +1330,16 @@
    "fecha": "2026-12-12"
   },
   "https://casaluma9.github.io/casaluma/producto/7450077072203-muneca-tiny-fashion/": {
-   "huella": "79d9ea5fe01018b1f9d1",
-   "fecha": "2026-12-16"
+   "huella": "c2c61f889ef9588c32a4",
+   "fecha": "2026-12-29"
   },
   "https://casaluma9.github.io/casaluma/producto/7450077072265-set-policia-c-granada/": {
    "huella": "37560d2a8ac646d99435",
    "fecha": "2026-12-19"
   },
   "https://casaluma9.github.io/casaluma/producto/7450077074214-auto-control-volante/": {
-   "huella": "4517db6b204b6b8cbc25",
-   "fecha": "2026-12-27"
+   "huella": "428fa138c5e67ffc868c",
+   "fecha": "2026-12-29"
   },
   "https://casaluma9.github.io/casaluma/producto/7450077074283-huevito-dino-p-armar/": {
    "huella": "16ab56fe21440fd5bfec",
@@ -1393,17 +1377,13 @@
    "huella": "8e6d2f688c37eecbbd97",
    "fecha": "2026-12-22"
   },
-  "https://casaluma9.github.io/casaluma/producto/7450077096698-binoculares-en-bolsa/": {
-   "huella": "cd16a21e5119ca6c290e",
-   "fecha": "2026-12-22"
-  },
   "https://casaluma9.github.io/casaluma/producto/7450077099514-juego-de-agua-pc/": {
    "huella": "b06a77e5691a56d977d5",
    "fecha": "2026-12-12"
   },
   "https://casaluma9.github.io/casaluma/producto/7450077125527-autos-metal-avengers/": {
-   "huella": "852b9aa22dea51d30ceb",
-   "fecha": "2026-12-27"
+   "huella": "02c5a0f836deaf8c89c6",
+   "fecha": "2026-12-29"
   },
   "https://casaluma9.github.io/casaluma/producto/7450077126258-auto-rally-monster-a-control/": {
    "huella": "5ee6854b1c7987268917",
@@ -1446,8 +1426,8 @@
    "fecha": "2026-12-22"
   },
   "https://casaluma9.github.io/casaluma/producto/7450077141992-muneca-tiny-c-cuatricilo/": {
-   "huella": "4d8de2b9ce25664d00c4",
-   "fecha": "2026-12-19"
+   "huella": "9df9197fd08d26673e08",
+   "fecha": "2026-12-29"
   },
   "https://casaluma9.github.io/casaluma/producto/7450077142135-set-bijouterie-tiny/": {
    "huella": "11ef404382fb89903c09",
@@ -1486,8 +1466,8 @@
    "fecha": "2026-12-24"
   },
   "https://casaluma9.github.io/casaluma/producto/7453038473064-juego-de-cartas-espanola/": {
-   "huella": "a5daec716c1425ed4e5d",
-   "fecha": "2026-12-18"
+   "huella": "7118508ddf732917d624",
+   "fecha": "2026-12-29"
   },
   "https://casaluma9.github.io/casaluma/producto/7453077200041-set-policia-md-c-reloj/": {
    "huella": "74c204704e17c55aeaa1",
@@ -1502,8 +1482,8 @@
    "fecha": "2026-12-24"
   },
   "https://casaluma9.github.io/casaluma/producto/7453077202977-mochila-de-agua-militar/": {
-   "huella": "f46a0fd0bf2f2ebecc8c",
-   "fecha": "2026-12-22"
+   "huella": "3909b53a602747c100b3",
+   "fecha": "2026-12-29"
   },
   "https://casaluma9.github.io/casaluma/producto/7453077211597-masas-para-moldear-valija-c-cortantes/": {
    "huella": "3e7216c0af6b2e0d9ae6",
@@ -1514,8 +1494,8 @@
    "fecha": "2026-12-24"
   },
   "https://casaluma9.github.io/casaluma/producto/7453077224634-conjunto-de-policia/": {
-   "huella": "79443b2971f9ca00be25",
-   "fecha": "2026-12-22"
+   "huella": "c99a0bdeedd9e5a4cb1e",
+   "fecha": "2026-12-29"
   },
   "https://casaluma9.github.io/casaluma/producto/7453077225846-caja-registradora-tiny/": {
    "huella": "c5db85bb30ef16c6672c",
@@ -1554,8 +1534,8 @@
    "fecha": "2026-12-24"
   },
   "https://casaluma9.github.io/casaluma/producto/7453077242379-camioneta-a-friccion-spiderman/": {
-   "huella": "251038346615be08038c",
-   "fecha": "2026-12-22"
+   "huella": "c1e5b53c9ad4d5efd0fe",
+   "fecha": "2026-12-29"
   },
   "https://casaluma9.github.io/casaluma/producto/7453077248067-autitos-metalicos-x4-marvel/": {
    "huella": "7c27668f43eb40a70329",
@@ -1574,16 +1554,16 @@
    "fecha": "2026-12-22"
   },
   "https://casaluma9.github.io/casaluma/producto/7453105002357-pinturita-dino-bebe/": {
-   "huella": "6c173147ffb243632904",
-   "fecha": "2026-12-24"
+   "huella": "397f3af1af5a717c05c8",
+   "fecha": "2026-12-29"
   },
   "https://casaluma9.github.io/casaluma/producto/7453105008816-auto-a-control-eco/": {
    "huella": "96e96ab99f678fa9f6d9",
    "fecha": "2026-12-24"
   },
   "https://casaluma9.github.io/casaluma/producto/7453105014527-camion-c-acoplados-de-f1-x9pcs-62x18cm/": {
-   "huella": "d8ca8d74aa1268a2fc16",
-   "fecha": "2026-12-22"
+   "huella": "c980ae6d5d091df317f7",
+   "fecha": "2026-12-29"
   },
   "https://casaluma9.github.io/casaluma/producto/7453105018228-pinturita-lechuza/": {
    "huella": "97a025fd18ad05e06591",
@@ -1598,12 +1578,8 @@
    "fecha": "2026-12-24"
   },
   "https://casaluma9.github.io/casaluma/producto/7706015677000-antiparras/": {
-   "huella": "ed1cbae846c19ace97ac",
-   "fecha": "2026-12-26"
-  },
-  "https://casaluma9.github.io/casaluma/producto/7706070631412-set-de-buceo-27-5cm/": {
-   "huella": "2a446d8135ed27257663",
-   "fecha": "2026-12-18"
+   "huella": "f0743e6ba08f2fa41aa6",
+   "fecha": "2026-12-29"
   },
   "https://casaluma9.github.io/casaluma/producto/7706071173966-set-de-buceo-30cm/": {
    "huella": "901d8a9cdae7c93bc55a",
@@ -1614,8 +1590,8 @@
    "fecha": "2026-12-12"
   },
   "https://casaluma9.github.io/casaluma/producto/7751079253981-muneca-tiny-rainbow-belu-31cm/": {
-   "huella": "12c543db62c18b16d781",
-   "fecha": "2026-12-16"
+   "huella": "2d50bac81c795a464844",
+   "fecha": "2026-12-29"
   },
   "https://casaluma9.github.io/casaluma/producto/7751079254025-muneca-tiny-rainbow-45cm-ropa-peluche/": {
    "huella": "209eb389031efd8fb42b",
@@ -1646,8 +1622,8 @@
    "fecha": "2026-12-12"
   },
   "https://casaluma9.github.io/casaluma/producto/7781512008700-mandolina-x22pcs/": {
-   "huella": "da7b1530d62b67190c8e",
-   "fecha": "2026-12-12"
+   "huella": "d1d9dd29aa121d855af4",
+   "fecha": "2026-12-29"
   },
   "https://casaluma9.github.io/casaluma/producto/7781512032804-set-x6-copas-de-vidrio-465ml-transparente/": {
    "huella": "9ebafda7c327dc3f0bec",
@@ -1694,8 +1670,8 @@
    "fecha": "2026-12-12"
   },
   "https://casaluma9.github.io/casaluma/producto/7790780089434-plato-hondo-blanco-ceramica/": {
-   "huella": "769d287f3b254b0118d0",
-   "fecha": "2026-12-12"
+   "huella": "abef7917c46a27d8aeb4",
+   "fecha": "2026-12-29"
   },
   "https://casaluma9.github.io/casaluma/producto/7790780094315-set-de-tazas-x4-arbol/": {
    "huella": "5c272bd431ac4741a210",
@@ -1822,16 +1798,20 @@
    "fecha": "2026-12-12"
   },
   "https://casaluma9.github.io/casaluma/producto/7791000000208-botella-termica-750ml-c-diseno-dicoe/": {
-   "huella": "7abf21f0981a04839ba0",
-   "fecha": "2026-12-18"
+   "huella": "900fb2b20975591fa1a4",
+   "fecha": "2026-12-29"
   },
   "https://casaluma9.github.io/casaluma/producto/7791130938280-libro-de-pintar/": {
-   "huella": "5ddd9e9e6f6ec3d8cb9e",
-   "fecha": "2026-12-28"
+   "huella": "b694b4796cfeefc3fea8",
+   "fecha": "2026-12-29"
   },
   "https://casaluma9.github.io/casaluma/producto/7791234560004-vaso-termico-hoppy-c-diseno-900ml-dicoe/": {
-   "huella": "c45990ca884ebb83b0a6",
-   "fecha": "2026-12-18"
+   "huella": "253a6da48ea5e576e184",
+   "fecha": "2026-12-29"
+  },
+  "https://casaluma9.github.io/casaluma/producto/7791762003219-cuad-epica-azul-x100hjs-rayado/": {
+   "huella": "afd6eaa59f4d59f4e6a5",
+   "fecha": "2026-12-29"
   },
   "https://casaluma9.github.io/casaluma/producto/7792024100004-set-x6-copa-de-vidrio-transparente-435ml/": {
    "huella": "89c020a5974c8d386d09",
@@ -1862,8 +1842,8 @@
    "fecha": "2026-12-22"
   },
   "https://casaluma9.github.io/casaluma/producto/7792435003710-auto-camion-basura-duravit/": {
-   "huella": "4371141e221c6f2a36be",
-   "fecha": "2026-12-27"
+   "huella": "86b96f0af1edd0f33285",
+   "fecha": "2026-12-29"
   },
   "https://casaluma9.github.io/casaluma/producto/7792435003758-elevador-mini-duravit/": {
    "huella": "830c313ac18f8e49f5a3",
@@ -1901,13 +1881,9 @@
    "huella": "2e961f09374bcf5c60e4",
    "fecha": "2026-12-22"
   },
-  "https://casaluma9.github.io/casaluma/producto/7792435006803-camion-volcador-duravit/": {
-   "huella": "099f6ad6b76be96342ab",
-   "fecha": "2026-12-22"
-  },
   "https://casaluma9.github.io/casaluma/producto/7792435007244-masa-en-balde-duravit/": {
-   "huella": "740c2e599b08f1cc136f",
-   "fecha": "2026-12-28"
+   "huella": "ecdc11c41df3f1c66d5c",
+   "fecha": "2026-12-29"
   },
   "https://casaluma9.github.io/casaluma/producto/7792508114909-farol-led/": {
    "huella": "8276a49c186e78144247",
@@ -1922,8 +1898,8 @@
    "fecha": "2026-12-24"
   },
   "https://casaluma9.github.io/casaluma/producto/7792530108754-calculadora-de-bolsillo/": {
-   "huella": "b3792631edb49fe217e4",
-   "fecha": "2026-12-21"
+   "huella": "63cc31f97bd78e284976",
+   "fecha": "2026-12-29"
   },
   "https://casaluma9.github.io/casaluma/producto/7792604221839-botella-termica-450/": {
    "huella": "0ed2e85fedebe17a1c88",
@@ -1970,8 +1946,8 @@
    "fecha": "2026-12-24"
   },
   "https://casaluma9.github.io/casaluma/producto/7795224327264-vaso-termico-afa-500ml/": {
-   "huella": "6489593e1a98bd4881aa",
-   "fecha": "2026-12-12"
+   "huella": "10538aefcad944338098",
+   "fecha": "2026-12-29"
   },
   "https://casaluma9.github.io/casaluma/producto/7795224327271-vaso-afa-c-sorbete-500ml/": {
    "huella": "23c784cf53aae8c3fbee",
@@ -1990,8 +1966,8 @@
    "fecha": "2026-12-22"
   },
   "https://casaluma9.github.io/casaluma/producto/7795224367567-vaso-afa-c-sorbete-600ml/": {
-   "huella": "f9a307301bf4c1b49e59",
-   "fecha": "2026-12-12"
+   "huella": "79efb587a6fd0337984b",
+   "fecha": "2026-12-29"
   },
   "https://casaluma9.github.io/casaluma/producto/7795345007304-billetes-didacticos/": {
    "huella": "71be5241320a963c075c",
@@ -2038,8 +2014,8 @@
    "fecha": "2026-12-22"
   },
   "https://casaluma9.github.io/casaluma/producto/7798052582706-slime-dr-lokus-c-bichos/": {
-   "huella": "81899bac9c70f6a25adf",
-   "fecha": "2026-12-12"
+   "huella": "e2a5c246bda7d9e857c7",
+   "fecha": "2026-12-29"
   },
   "https://casaluma9.github.io/casaluma/producto/7798052582881-valija-carry-on/": {
    "huella": "ab67a6092650ccc31e16",
@@ -2061,13 +2037,9 @@
    "huella": "c01042969cfda91ecf69",
    "fecha": "2026-12-22"
   },
-  "https://casaluma9.github.io/casaluma/producto/7798121287822-mini-volcador-jugar/": {
-   "huella": "dea1dc8086f19d457aae",
-   "fecha": "2026-12-28"
-  },
   "https://casaluma9.github.io/casaluma/producto/7798121288171-tren-x4-jugar/": {
-   "huella": "6c0147494c54634a42fb",
-   "fecha": "2026-12-27"
+   "huella": "072f0fc6a7ec255732a0",
+   "fecha": "2026-12-29"
   },
   "https://casaluma9.github.io/casaluma/producto/7798121288300-auto-x4/": {
    "huella": "ca2313bacd4a8872e222",
@@ -2130,8 +2102,8 @@
    "fecha": "2026-12-12"
   },
   "https://casaluma9.github.io/casaluma/producto/7798302935856-carpeta-3-solapa-oficio-quita-pesares-mooving/": {
-   "huella": "d2b8c20777c19d447c66",
-   "fecha": "2026-12-21"
+   "huella": "e3fb4005e99adf248561",
+   "fecha": "2026-12-29"
   },
   "https://casaluma9.github.io/casaluma/producto/7798302937775-separadores-x6-c-solapa-n3-spiderman-mooving/": {
    "huella": "911d095834780869fa0b",
@@ -2157,10 +2129,6 @@
    "huella": "6559b424aff86fd5e22a",
    "fecha": "2026-12-21"
   },
-  "https://casaluma9.github.io/casaluma/producto/7798465465-cinta-confitera/": {
-   "huella": "6b67b466cb11807a4ff1",
-   "fecha": "2026-12-12"
-  },
   "https://casaluma9.github.io/casaluma/producto/7798778413555-plato-playo-x6-durax/": {
    "huella": "6e7f08c36e44c77090c7",
    "fecha": "2026-12-12"
@@ -2182,8 +2150,8 @@
    "fecha": "2026-12-12"
   },
   "https://casaluma9.github.io/casaluma/producto/7799133013577-carpeta-3-solapas-oficio-stich-mooving/": {
-   "huella": "181b96e92ee3518ffa0a",
-   "fecha": "2026-12-21"
+   "huella": "1e5acfe8dc3ccd35b66d",
+   "fecha": "2026-12-29"
   },
   "https://casaluma9.github.io/casaluma/producto/7799133014321-etiquetas-x12-stitch-mooving/": {
    "huella": "c75f69ba4978f9ea189e",
@@ -2246,8 +2214,8 @@
    "fecha": "2026-12-12"
   },
   "https://casaluma9.github.io/casaluma/producto/7799133043864-carpeta-n3-chicas-super-poderosas-mooving/": {
-   "huella": "75e297d3a6012a44f733",
-   "fecha": "2026-12-21"
+   "huella": "07332271bfddcd91e2f1",
+   "fecha": "2026-12-29"
   },
   "https://casaluma9.github.io/casaluma/producto/7850421440120-termo-media-manija-c-mate-disenos/": {
    "huella": "50a01bb02a4d70ac89a9",
@@ -2274,8 +2242,8 @@
    "fecha": "2026-12-12"
   },
   "https://casaluma9.github.io/casaluma/producto/7899222756269-spinner-ball/": {
-   "huella": "2941b622500f3f1a8882",
-   "fecha": "2026-12-18"
+   "huella": "cebfa3387efa3eac6caa",
+   "fecha": "2026-12-29"
   },
   "https://casaluma9.github.io/casaluma/producto/7899454402521-balanza-digital-de-cocina-10kg/": {
    "huella": "64b5dcc4b0171a2fdeec",
@@ -2318,8 +2286,8 @@
    "fecha": "2026-12-22"
   },
   "https://casaluma9.github.io/casaluma/producto/9656594998992-vaso-termico-hoppy-900ml-dicoe/": {
-   "huella": "4c2813853bfd0fbc6962",
-   "fecha": "2026-12-22"
+   "huella": "871816f9f6729375469d",
+   "fecha": "2026-12-29"
   },
   "https://casaluma9.github.io/casaluma/producto/9780201379600-birome-borrable-x12-katana-azul/": {
    "huella": "130a75a56303aff0951c",
@@ -2458,8 +2426,8 @@
    "fecha": "2026-12-20"
   },
   "https://casaluma9.github.io/casaluma/producto/PRD-1787842206984-avon-x1-rayado/": {
-   "huella": "a58d7efce12692e86628",
-   "fecha": "2026-12-12"
+   "huella": "0964e31fe4b23de6780f",
+   "fecha": "2026-12-29"
   },
   "https://casaluma9.github.io/casaluma/producto/PRD-1787847424000-bolso-kuromi/": {
    "huella": "8a2323436a1b81dcd64a",
@@ -2494,20 +2462,16 @@
    "fecha": "2026-12-24"
   },
   "https://casaluma9.github.io/casaluma/producto/PRD-1787933816438-juego-de-domino-frutas/": {
-   "huella": "22fea01f1cab6ac27929",
-   "fecha": "2026-12-18"
+   "huella": "f3dcf4c875bb05a18c3e",
+   "fecha": "2026-12-29"
   },
   "https://casaluma9.github.io/casaluma/producto/PRD-1787933851110-juego-de-domino-animales/": {
-   "huella": "fb37308ad452e8d79b9d",
-   "fecha": "2026-12-18"
+   "huella": "a1be85c49ac132d6c92e",
+   "fecha": "2026-12-29"
   },
   "https://casaluma9.github.io/casaluma/producto/PRD-1787934629305-juego-de-domino-afa/": {
-   "huella": "65969f658eaea2fea06c",
-   "fecha": "2026-12-18"
-  },
-  "https://casaluma9.github.io/casaluma/producto/PRD-1788014988943-generala/": {
-   "huella": "166e05f176e38e8927b1",
-   "fecha": "2026-12-18"
+   "huella": "af5b73db028577f6a1e7",
+   "fecha": "2026-12-29"
   },
   "https://casaluma9.github.io/casaluma/producto/PRD-1788026987995-yerbera-y-azucarera-plateado/": {
    "huella": "4bcb174bdf1e35d16e49",
@@ -2630,8 +2594,8 @@
    "fecha": "2026-12-12"
   },
   "https://casaluma9.github.io/casaluma/producto/PRD-1791986113188-pistola-de-agua-personajes/": {
-   "huella": "03802430ba2884d3eea4",
-   "fecha": "2026-12-22"
+   "huella": "97a349f0e12363418578",
+   "fecha": "2026-12-29"
   },
   "https://casaluma9.github.io/casaluma/producto/PRD-1792419855250-plato-playo-plastico-chico-21cm/": {
    "huella": "d76e9c7cfbb00d748f46",
@@ -2681,14 +2645,6 @@
    "huella": "54e6983753d963939904",
    "fecha": "2026-12-24"
   },
-  "https://casaluma9.github.io/casaluma/producto/PRD-1794927500721-pelota-personajes-n-5/": {
-   "huella": "87cb64f78fddb1429e64",
-   "fecha": "2026-12-12"
-  },
-  "https://casaluma9.github.io/casaluma/producto/PRD-1795105625844-disfraz-infantil-spiderman/": {
-   "huella": "47d42c345416fc04a6f6",
-   "fecha": "2026-12-21"
-  },
   "https://casaluma9.github.io/casaluma/producto/PRD-1795105820007-disfraz-infantil-hulk/": {
    "huella": "1e244e841c2b2965b1a6",
    "fecha": "2026-12-12"
@@ -2726,8 +2682,8 @@
    "fecha": "2026-12-27"
   },
   "https://casaluma9.github.io/casaluma/producto/PRD-1795190126261-873-birome-borrable-filgo/": {
-   "huella": "56203cb78c906c41e75b",
-   "fecha": "2026-12-21"
+   "huella": "74404dd4faa79d00fa9e",
+   "fecha": "2026-12-29"
   },
   "https://casaluma9.github.io/casaluma/producto/PRD-1795536537346-frisbees-galactico/": {
    "huella": "dff48392b3f1b677a382",
@@ -2737,29 +2693,25 @@
    "huella": "3700fdd3c767a2bf92bd",
    "fecha": "2026-12-12"
   },
-  "https://casaluma9.github.io/casaluma/producto/PRD-1796307904545-chaski-boom-x3-cajitas/": {
-   "huella": "979ae79f8b1f1e8d942d",
-   "fecha": "2026-12-12"
-  },
   "https://casaluma9.github.io/casaluma/producto/PRD-1796308653273-granada-explosiva/": {
-   "huella": "a055f4d5283f0df8de8c",
-   "fecha": "2026-12-12"
+   "huella": "dab44163a78af6a271ba",
+   "fecha": "2026-12-29"
   },
   "https://casaluma9.github.io/casaluma/producto/PRD-1796496724138-628-auto-cars-a-control-remoto-con-sonido-y-luces/": {
    "huella": "108d1c4ca8afcbd85d44",
    "fecha": "2026-12-27"
   },
   "https://casaluma9.github.io/casaluma/producto/PRD-1796665146376-fosforito-petardo-pack-x40-unidades-apto-para-agua/": {
-   "huella": "f3bda01221af515ad50a",
-   "fecha": "2026-12-12"
+   "huella": "09be13fdbe5ddccf7569",
+   "fecha": "2026-12-29"
   },
   "https://casaluma9.github.io/casaluma/producto/PRD-1796844468569-966-squishy-chocolate-cubierto-con-cera/": {
    "huella": "19148ff8c760222b636e",
    "fecha": "2026-12-25"
   },
   "https://casaluma9.github.io/casaluma/producto/PRD-1796996517442-juego-de-ajedrez-tablero-27x27/": {
-   "huella": "46d57f26ea2e6ba44a8c",
-   "fecha": "2026-12-18"
+   "huella": "336890123a84a1ed935e",
+   "fecha": "2026-12-29"
   },
   "https://casaluma9.github.io/casaluma/producto/PRD-1797287066708-peluche-k-pop-con-sonido-43cm/": {
    "huella": "71d5672d4c84e994ddc2",
@@ -2808,6 +2760,10 @@
   "https://casaluma9.github.io/casaluma/producto/PRD-1797975692297-avion-dron/": {
    "huella": "e09aad11f50b15ef7e43",
    "fecha": "2026-12-27"
+  },
+  "https://casaluma9.github.io/casaluma/producto/PRD-1798478186865-420-tren-x1/": {
+   "huella": "1188db48893f8a815436",
+   "fecha": "2026-12-29"
   },
   "https://casaluma9.github.io/casaluma/producto/RACING-billetera-afa/": {
    "huella": "7029880f84cfdce23e6e",
