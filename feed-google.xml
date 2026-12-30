@@ -56,7 +56,7 @@
   <g:link>https://casaluma9.github.io/casaluma/producto/6926230446026-animales-domesticos-bolsa-x4/</g:link>
   <g:image_link>https://lh3.googleusercontent.com/d/1mlWqwJhMCKDGiEZd1kAtPVO5XNwhJ_8a</g:image_link>
   <g:availability>in_stock</g:availability>
-  <g:price>4900.00 ARS</g:price>
+  <g:price>5000.00 ARS</g:price>
   <g:condition>new</g:condition>
   <g:brand>Genérico</g:brand>
   <g:gtin>6926230446026</g:gtin>
@@ -995,21 +995,6 @@
   <g:custom_label_0>JUGUETERIA</g:custom_label_0>
 </item>
 <item>
-  <g:id>6920257281202</g:id>
-  <g:title>Teclado Musical Mono</g:title>
-  <g:description>Teclado Musical Mono. Instrumento musical de juguete para descubrir sonidos y melodías. Estimula el oído, el ritmo y la creatividad. The Music Animal: pianito con forma de monito y banana, con melodías y sonidos de animales. Funciona a pilas. Contenido: Teclado musical mono con banana (color surtido). Edad recomendada: desde 18 meses.</g:description>
-  <g:link>https://casaluma9.github.io/casaluma/producto/6920257281202-teclado-musical-mono/</g:link>
-  <g:image_link>https://lh3.googleusercontent.com/d/1kI0fXlpkTZHUCwNmidCSfWeSsJF9J46Q</g:image_link>
-  <g:availability>in_stock</g:availability>
-  <g:price>10000.00 ARS</g:price>
-  <g:condition>new</g:condition>
-  <g:brand>Genérico</g:brand>
-  <g:gtin>6920257281202</g:gtin>
-  <g:product_type>JUGUETERIA</g:product_type>
-  <g:material>Plástico</g:material>
-  <g:custom_label_0>JUGUETERIA</g:custom_label_0>
-</item>
-<item>
   <g:id>7798121287808</g:id>
   <g:title>Tractor Jugar</g:title>
   <g:description>Tractor Jugar. Vehículo de juguete Jugar resistente para jugar a las carreras, transportar y construir. Ideal para estimular la imaginación y el juego libre. Tractor de juguete Jugar de plástico resistente. Industria argentina. Contenido: 1 tractor (azul o verde). Edad recomendada: desde 2 años.</g:description>
@@ -1232,6 +1217,21 @@
   <g:identifier_exists>no</g:identifier_exists>
   <g:product_type>JUGUETERIA</g:product_type>
   <g:material>Vidrio</g:material>
+  <g:custom_label_0>JUGUETERIA</g:custom_label_0>
+</item>
+<item>
+  <g:id>PRD-1786582556076</g:id>
+  <g:title>Pata Pata</g:title>
+  <g:description>Pata Pata. Correpasillos / pata pata para que los más chicos se impulsen con los pies y ganen equilibrio y confianza al moverse. Resistente y estable para usar dentro de casa. Correpasillos pata pata con volante y bocina. Colores surtidos: verde, azul o rosa. Industria argentina. Contenido: 1 pata pata con volante y bocina (color surtido). Edad recomendada: desde 12 meses.</g:description>
+  <g:link>https://casaluma9.github.io/casaluma/producto/PRD-1786582556076-pata-pata/</g:link>
+  <g:image_link>https://lh3.googleusercontent.com/d/1H2yMBqxW676fcCU300sfqgU-3Vm3P5Hh</g:image_link>
+  <g:availability>in_stock</g:availability>
+  <g:price>7500.00 ARS</g:price>
+  <g:condition>new</g:condition>
+  <g:brand>Genérico</g:brand>
+  <g:identifier_exists>no</g:identifier_exists>
+  <g:product_type>JUGUETERIA</g:product_type>
+  <g:material>Plástico</g:material>
   <g:custom_label_0>JUGUETERIA</g:custom_label_0>
 </item>
 <item>
@@ -1853,6 +1853,21 @@
   <g:gtin>7450077095226</g:gtin>
   <g:product_type>JUGUETERIA</g:product_type>
   <g:material>Goma blanda (vinilo)</g:material>
+  <g:custom_label_0>JUGUETERIA</g:custom_label_0>
+</item>
+<item>
+  <g:id>PRD-1788628372879</g:id>
+  <g:title>Auto Bombero Duravit</g:title>
+  <g:description>Auto Bombero Duravit. Vehículo de juguete Duravit resistente para jugar a las carreras, transportar y construir. Ideal para estimular la imaginación y el juego libre. Camión de bomberos Duravit de plástico resistente con cañón giratorio. Industria argentina. Contenido: 1 camión de bomberos con cañón de agua. Edad recomendada: desde 2 años.</g:description>
+  <g:link>https://casaluma9.github.io/casaluma/producto/PRD-1788628372879-auto-bombero-duravit/</g:link>
+  <g:image_link>https://lh3.googleusercontent.com/d/18bt9Lhpz21sO-K9AaTP7gR-mrwgRD1_e</g:image_link>
+  <g:availability>in_stock</g:availability>
+  <g:price>3500.00 ARS</g:price>
+  <g:condition>new</g:condition>
+  <g:brand>Duravit</g:brand>
+  <g:identifier_exists>no</g:identifier_exists>
+  <g:product_type>JUGUETERIA</g:product_type>
+  <g:material>Plástico (polietileno) de alta resistencia</g:material>
   <g:custom_label_0>JUGUETERIA</g:custom_label_0>
 </item>
 <item>
@@ -2790,6 +2805,21 @@
   <g:gtin>6924210924984</g:gtin>
   <g:product_type>JUGUETERIA</g:product_type>
   <g:material>Plástico</g:material>
+  <g:custom_label_0>JUGUETERIA</g:custom_label_0>
+</item>
+<item>
+  <g:id>7792435004519</g:id>
+  <g:title>Set de Carga x2 Duravit</g:title>
+  <g:description>Set de Carga x2 Duravit. Vehículo de juguete Duravit resistente para jugar a las carreras, transportar y construir. Ideal para estimular la imaginación y el juego libre. Contenido: 2 unidades. Edad recomendada: desde 2 años.</g:description>
+  <g:link>https://casaluma9.github.io/casaluma/producto/7792435004519-set-de-carga-x2-duravit/</g:link>
+  <g:image_link>https://lh3.googleusercontent.com/d/1h6lHZiwhv9CWdzjERMsR4zYe8Z1LGQQl</g:image_link>
+  <g:availability>in_stock</g:availability>
+  <g:price>24500.00 ARS</g:price>
+  <g:condition>new</g:condition>
+  <g:brand>Duravit</g:brand>
+  <g:gtin>7792435004519</g:gtin>
+  <g:product_type>JUGUETERIA</g:product_type>
+  <g:material>Plástico (polietileno) de alta resistencia</g:material>
   <g:custom_label_0>JUGUETERIA</g:custom_label_0>
 </item>
 <item>
@@ -4106,19 +4136,6 @@
   <g:gtin>7706071173966</g:gtin>
   <g:product_type>VERANO</g:product_type>
   <g:material>Silicona y plástico</g:material>
-  <g:custom_label_0>VERANO</g:custom_label_0>
-</item>
-<item>
-  <g:id>7798141993802</g:id>
-  <g:title>Balde Castillo c/Pala y Rastrillo</g:title>
-  <g:description>Balde Castillo c/Pala y Rastrillo — Verano. Venta en CASA LUMA. Envíos a todo el país.</g:description>
-  <g:link>https://casaluma9.github.io/casaluma/producto/7798141993802-balde-castillo-c-pala-y-rastrillo/</g:link>
-  <g:image_link>https://lh3.googleusercontent.com/d/1IhvzkI4xLuJJgpAhyYgbtffpdsDIq1QD</g:image_link>
-  <g:availability>in_stock</g:availability>
-  <g:price>2900.00 ARS</g:price>
-  <g:condition>new</g:condition>
-  <g:gtin>7798141993802</g:gtin>
-  <g:product_type>VERANO</g:product_type>
   <g:custom_label_0>VERANO</g:custom_label_0>
 </item>
 <item>
@@ -7090,7 +7107,7 @@
   <g:link>https://casaluma9.github.io/casaluma/producto/6512903749792-termo-media-manija-river-1l/</g:link>
   <g:image_link>https://lh3.googleusercontent.com/d/1Kq5UW9kPMdsKJ2KGM5gsZv5JzuZNk9Sx</g:image_link>
   <g:availability>in_stock</g:availability>
-  <g:price>16000.00 ARS</g:price>
+  <g:price>21000.00 ARS</g:price>
   <g:condition>new</g:condition>
   <g:brand>Genérico</g:brand>
   <g:identifier_exists>no</g:identifier_exists>
@@ -7265,18 +7282,16 @@
   <g:custom_label_0>TERMICOS</g:custom_label_0>
 </item>
 <item>
-  <g:id>1780998104209</g:id>
-  <g:title>Botella Sport c/Diseños 750ml</g:title>
-  <g:description>Botella Sport c/Diseños 750ml. Botella reutilizable práctica para el gimnasio, la escuela o el trabajo. Medidas: Capacidad 750 ml.</g:description>
-  <g:link>https://casaluma9.github.io/casaluma/producto/1780998104209-botella-sport-c-disenos-750ml/</g:link>
-  <g:image_link>https://lh3.googleusercontent.com/d/1VuqZYYGcm1EGT6eviSWyGhZrzVhWiCIA</g:image_link>
+  <g:id>7791000000208</g:id>
+  <g:title>Botella Termica 750ml c/Diseño Dicoe</g:title>
+  <g:description>Botella Termica 750ml c/Diseño Dicoe — Termicos. Venta en CASA LUMA. Envíos a todo el país.</g:description>
+  <g:link>https://casaluma9.github.io/casaluma/producto/7791000000208-botella-termica-750ml-c-diseno-dicoe/</g:link>
+  <g:image_link>https://lh3.googleusercontent.com/d/142512aQW-KcDQ5P_nTZihn3MwzZWcVxC</g:image_link>
   <g:availability>in_stock</g:availability>
   <g:price>12000.00 ARS</g:price>
   <g:condition>new</g:condition>
-  <g:brand>Genérico</g:brand>
-  <g:gtin>1780998104209</g:gtin>
+  <g:gtin>7791000000208</g:gtin>
   <g:product_type>TERMICOS</g:product_type>
-  <g:material>Plástico libre de BPA</g:material>
   <g:custom_label_0>TERMICOS</g:custom_label_0>
 </item>
 <item>
@@ -7305,36 +7320,6 @@
   <g:condition>new</g:condition>
   <g:brand>Genérico</g:brand>
   <g:gtin>6982026000063</g:gtin>
-  <g:product_type>TERMICOS</g:product_type>
-  <g:material>Acero inoxidable</g:material>
-  <g:custom_label_0>TERMICOS</g:custom_label_0>
-</item>
-<item>
-  <g:id>1780998102755</g:id>
-  <g:title>Botella Sport 750ml</g:title>
-  <g:description>Botella Sport 750ml. Botella reutilizable práctica para el gimnasio, la escuela o el trabajo. Medidas: Capacidad 750 ml.</g:description>
-  <g:link>https://casaluma9.github.io/casaluma/producto/1780998102755-botella-sport-750ml/</g:link>
-  <g:image_link>https://lh3.googleusercontent.com/d/1m_hdEj4QdKiINP5M4IVBNiztnoIazvVE</g:image_link>
-  <g:availability>in_stock</g:availability>
-  <g:price>13500.00 ARS</g:price>
-  <g:condition>new</g:condition>
-  <g:brand>Genérico</g:brand>
-  <g:gtin>1780998102755</g:gtin>
-  <g:product_type>TERMICOS</g:product_type>
-  <g:material>Plástico libre de BPA</g:material>
-  <g:custom_label_0>TERMICOS</g:custom_label_0>
-</item>
-<item>
-  <g:id>1780998104148</g:id>
-  <g:title>Botella Termica con Diseño 650ml</g:title>
-  <g:description>Botella Termica con Diseño 650ml. Botella / taza térmica de doble pared que mantiene la temperatura de tus bebidas. Práctica para llevar a todos lados. Medidas: Capacidad 650 ml.</g:description>
-  <g:link>https://casaluma9.github.io/casaluma/producto/1780998104148-botella-termica-con-diseno-650ml/</g:link>
-  <g:image_link>https://lh3.googleusercontent.com/d/1ZnnmMVkqagIVRzIE2kV2f9dnee4az-mj</g:image_link>
-  <g:availability>in_stock</g:availability>
-  <g:price>13500.00 ARS</g:price>
-  <g:condition>new</g:condition>
-  <g:brand>Genérico</g:brand>
-  <g:gtin>1780998104148</g:gtin>
   <g:product_type>TERMICOS</g:product_type>
   <g:material>Acero inoxidable</g:material>
   <g:custom_label_0>TERMICOS</g:custom_label_0>
@@ -9426,19 +9411,6 @@
   <g:custom_label_0>JUGUETERÍA</g:custom_label_0>
 </item>
 <item>
-  <g:id>8528658585479</g:id>
-  <g:title>Pistola burbujero a pila</g:title>
-  <g:description>Pistola burbujero a pila — Jugueteria. Venta en CASA LUMA. Envíos a todo el país.</g:description>
-  <g:link>https://casaluma9.github.io/casaluma/producto/8528658585479-pistola-burbujero-a-pila/</g:link>
-  <g:image_link>https://lh3.googleusercontent.com/d/17x-KHJQq-lyujlqRSI-YnP5TNh1m093G</g:image_link>
-  <g:availability>in_stock</g:availability>
-  <g:price>11000.00 ARS</g:price>
-  <g:condition>new</g:condition>
-  <g:gtin>8528658585479</g:gtin>
-  <g:product_type>JUGUETERIA</g:product_type>
-  <g:custom_label_0>JUGUETERIA</g:custom_label_0>
-</item>
-<item>
   <g:id>6116</g:id>
   <g:title>Muñeca k-pop articulada con sonido</g:title>
   <g:description>Muñeca k-pop articulada con sonido — Jugueteria. Venta en CASA LUMA. Envíos a todo el país.</g:description>
@@ -9621,6 +9593,58 @@
   <g:custom_label_0>JUGUETERIA</g:custom_label_0>
 </item>
 <item>
+  <g:id>6512773780787</g:id>
+  <g:title>Botella Termica Sport 500ml Dicoe</g:title>
+  <g:description>Botella Termica Sport 500ml Dicoe — Termicos. Venta en CASA LUMA. Envíos a todo el país.</g:description>
+  <g:link>https://casaluma9.github.io/casaluma/producto/6512773780787-botella-termica-sport-500ml-dicoe/</g:link>
+  <g:image_link>https://lh3.googleusercontent.com/d/1Nahwwdz-WieqG_LL-IQBeLWUc6klKeMD</g:image_link>
+  <g:availability>in_stock</g:availability>
+  <g:price>9200.00 ARS</g:price>
+  <g:condition>new</g:condition>
+  <g:identifier_exists>no</g:identifier_exists>
+  <g:product_type>TERMICOS</g:product_type>
+  <g:custom_label_0>TERMICOS</g:custom_label_0>
+</item>
+<item>
+  <g:id>5658565430180</g:id>
+  <g:title>Botella Térmica Sport 750ml c/Diseño Luo</g:title>
+  <g:description>Botella Térmica Sport 750ml c/Diseño Luo — Termicos. Venta en CASA LUMA. Envíos a todo el país.</g:description>
+  <g:link>https://casaluma9.github.io/casaluma/producto/5658565430180-botella-termica-sport-750ml-c-diseno-luo/</g:link>
+  <g:image_link>https://lh3.googleusercontent.com/d/1g3liQzk-J4Y54w88ataCn3HliT2Rnzjy</g:image_link>
+  <g:availability>in_stock</g:availability>
+  <g:price>12500.00 ARS</g:price>
+  <g:condition>new</g:condition>
+  <g:gtin>5658565430180</g:gtin>
+  <g:product_type>TERMICOS</g:product_type>
+  <g:custom_label_0>TERMICOS</g:custom_label_0>
+</item>
+<item>
+  <g:id>7791234560004</g:id>
+  <g:title>Vaso Térmico Hoppy c/Diseño 900ml Dicoe</g:title>
+  <g:description>Vaso Térmico Hoppy c/Diseño 900ml Dicoe — Termicos. Venta en CASA LUMA. Envíos a todo el país.</g:description>
+  <g:link>https://casaluma9.github.io/casaluma/producto/7791234560004-vaso-termico-hoppy-c-diseno-900ml-dicoe/</g:link>
+  <g:image_link>https://lh3.googleusercontent.com/d/1KPnDePsU2fQ3gcdStKnnwvdVpkBICUa_</g:image_link>
+  <g:availability>in_stock</g:availability>
+  <g:price>15000.00 ARS</g:price>
+  <g:condition>new</g:condition>
+  <g:gtin>7791234560004</g:gtin>
+  <g:product_type>TERMICOS</g:product_type>
+  <g:custom_label_0>TERMICOS</g:custom_label_0>
+</item>
+<item>
+  <g:id>9656594998992</g:id>
+  <g:title>Vaso Termico Hoppy 900ml Dicoe</g:title>
+  <g:description>Vaso Termico Hoppy 900ml Dicoe — Termicos. Venta en CASA LUMA. Envíos a todo el país.</g:description>
+  <g:link>https://casaluma9.github.io/casaluma/producto/9656594998992-vaso-termico-hoppy-900ml-dicoe/</g:link>
+  <g:image_link>https://lh3.googleusercontent.com/d/1xvB9VWVEp6H1pem4ZS0aJYSB73_eGkbA</g:image_link>
+  <g:availability>in_stock</g:availability>
+  <g:price>13000.00 ARS</g:price>
+  <g:condition>new</g:condition>
+  <g:identifier_exists>no</g:identifier_exists>
+  <g:product_type>TERMICOS</g:product_type>
+  <g:custom_label_0>TERMICOS</g:custom_label_0>
+</item>
+<item>
   <g:id>6925388904211</g:id>
   <g:title>Bebe c/Accesorios Little Baby c/sonido</g:title>
   <g:description>Bebe c/Accesorios Little Baby c/sonido — Jugueteria. Venta en CASA LUMA. Envíos a todo el país.</g:description>
@@ -9657,6 +9681,19 @@
   <g:price>17900.00 ARS</g:price>
   <g:condition>new</g:condition>
   <g:gtin>6904025093938</g:gtin>
+  <g:product_type>JUGUETERIA</g:product_type>
+  <g:custom_label_0>JUGUETERIA</g:custom_label_0>
+</item>
+<item>
+  <g:id>PRD-1797612358814</g:id>
+  <g:title>Pelota goma x5</g:title>
+  <g:description>Pelota goma x5 — Jugueteria. También por caja de 1 unidades. Venta en CASA LUMA. Envíos a todo el país.</g:description>
+  <g:link>https://casaluma9.github.io/casaluma/producto/PRD-1797612358814-pelota-goma-x5/</g:link>
+  <g:image_link>https://lh3.googleusercontent.com/d/1WbsS4rPLzkbk7hp1oMi8Wss1itogH1NH</g:image_link>
+  <g:availability>in_stock</g:availability>
+  <g:price>4000.00 ARS</g:price>
+  <g:condition>new</g:condition>
+  <g:identifier_exists>no</g:identifier_exists>
   <g:product_type>JUGUETERIA</g:product_type>
   <g:custom_label_0>JUGUETERIA</g:custom_label_0>
 </item>
@@ -9799,6 +9836,19 @@
   <g:custom_label_0>JUGUETERÍA</g:custom_label_0>
 </item>
 <item>
+  <g:id>7793438216688</g:id>
+  <g:title>Monopatín 3 ruedas c/luces hasta 7 años</g:title>
+  <g:description>Monopatín 3 ruedas c/luces hasta 7 años — Juguetería. Venta en CASA LUMA. Envíos a todo el país.</g:description>
+  <g:link>https://casaluma9.github.io/casaluma/producto/7793438216688-monopatin-3-ruedas-c-luces-hasta-7-anos/</g:link>
+  <g:image_link>https://lh3.googleusercontent.com/d/17dm-C-CRJv29gPFYC-gBDeLHTWmtBtx-</g:image_link>
+  <g:availability>in_stock</g:availability>
+  <g:price>20000.00 ARS</g:price>
+  <g:condition>new</g:condition>
+  <g:gtin>7793438216688</g:gtin>
+  <g:product_type>JUGUETERÍA</g:product_type>
+  <g:custom_label_0>JUGUETERÍA</g:custom_label_0>
+</item>
+<item>
   <g:id>7793438216718</g:id>
   <g:title>MONOPATIN 3 RUEDAS de 3 a 5 años</g:title>
   <g:description>MONOPATIN 3 RUEDAS de 3 a 5 años — Juguetería. Venta en CASA LUMA. Envíos a todo el país.</g:description>
@@ -9864,6 +9914,19 @@
   <g:custom_label_0>VERANO</g:custom_label_0>
 </item>
 <item>
+  <g:id>6920388605830</g:id>
+  <g:title>Bote bebe 69x69cm de 0 a 1 año</g:title>
+  <g:description>Bote bebe 69x69cm de 0 a 1 año — Verano. Venta en CASA LUMA. Envíos a todo el país.</g:description>
+  <g:link>https://casaluma9.github.io/casaluma/producto/6920388605830-bote-bebe-69x69cm-de-0-a-1-ano/</g:link>
+  <g:image_link>https://lh3.googleusercontent.com/d/1qnIiPQcFKiI3XKL7AtHkrobPtkHPIbf7</g:image_link>
+  <g:availability>in_stock</g:availability>
+  <g:price>11000.00 ARS</g:price>
+  <g:condition>new</g:condition>
+  <g:gtin>6920388605830</g:gtin>
+  <g:product_type>VERANO</g:product_type>
+  <g:custom_label_0>VERANO</g:custom_label_0>
+</item>
+<item>
   <g:id>PRD-1797975692297</g:id>
   <g:title>Avion dron</g:title>
   <g:description>Avion dron — Jugueteria. Venta en CASA LUMA. Envíos a todo el país.</g:description>
@@ -9875,6 +9938,117 @@
   <g:identifier_exists>no</g:identifier_exists>
   <g:product_type>JUGUETERIA</g:product_type>
   <g:custom_label_0>JUGUETERIA</g:custom_label_0>
+</item>
+<item>
+  <g:id>7798155604626</g:id>
+  <g:title>Masa animales</g:title>
+  <g:description>Masa animales. Venta en CASA LUMA. Envíos a todo el país.</g:description>
+  <g:link>https://casaluma9.github.io/casaluma/producto/7798155604626-masa-animales/</g:link>
+  <g:image_link>https://lh3.googleusercontent.com/d/1veyLvjCHzUGSKMeK_7zwGiRXspzFIncI</g:image_link>
+  <g:availability>in_stock</g:availability>
+  <g:price>1500.00 ARS</g:price>
+  <g:condition>new</g:condition>
+  <g:gtin>7798155604626</g:gtin>
+</item>
+<item>
+  <g:id>PRD-1798478186865-420</g:id>
+  <g:title>tren x1</g:title>
+  <g:description>tren x1. Venta en CASA LUMA. Envíos a todo el país.</g:description>
+  <g:link>https://casaluma9.github.io/casaluma/producto/PRD-1798478186865-420-tren-x1/</g:link>
+  <g:image_link>https://lh3.googleusercontent.com/d/11gnkCIrnf24XXIfgOmgbMrmGVPTQSVqH</g:image_link>
+  <g:availability>in_stock</g:availability>
+  <g:price>1500.00 ARS</g:price>
+  <g:condition>new</g:condition>
+  <g:identifier_exists>no</g:identifier_exists>
+</item>
+<item>
+  <g:id>PRD-1798551838816-616</g:id>
+  <g:title>Limpia ppas de colores x100</g:title>
+  <g:description>Limpia ppas de colores x100. Venta en CASA LUMA. Envíos a todo el país.</g:description>
+  <g:link>https://casaluma9.github.io/casaluma/producto/PRD-1798551838816-616-limpia-ppas-de-colores-x100/</g:link>
+  <g:image_link>https://lh3.googleusercontent.com/d/1e9Yiu6rM9DsQxo409uWt2dNRblpPdZfe</g:image_link>
+  <g:availability>in_stock</g:availability>
+  <g:price>3500.00 ARS</g:price>
+  <g:condition>new</g:condition>
+  <g:identifier_exists>no</g:identifier_exists>
+</item>
+<item>
+  <g:id>7792435002287</g:id>
+  <g:title>Cuatriciclo duravit</g:title>
+  <g:description>Cuatriciclo duravit — Jugueteria. Venta en CASA LUMA. Envíos a todo el país.</g:description>
+  <g:link>https://casaluma9.github.io/casaluma/producto/7792435002287-cuatriciclo-duravit/</g:link>
+  <g:image_link>https://lh3.googleusercontent.com/d/1ZZBV_Y6VVWM_exgiU-tf3cyJy63yXJ4z</g:image_link>
+  <g:availability>in_stock</g:availability>
+  <g:price>7500.00 ARS</g:price>
+  <g:condition>new</g:condition>
+  <g:gtin>7792435002287</g:gtin>
+  <g:product_type>JUGUETERIA</g:product_type>
+  <g:custom_label_0>JUGUETERIA</g:custom_label_0>
+</item>
+<item>
+  <g:id>7008</g:id>
+  <g:title>Birome x10Colores My Little Pony</g:title>
+  <g:description>Birome x10Colores My Little Pony — Libreria. Venta en CASA LUMA. Envíos a todo el país.</g:description>
+  <g:link>https://casaluma9.github.io/casaluma/producto/7008-birome-x10colores-my-little-pony/</g:link>
+  <g:image_link>https://lh3.googleusercontent.com/d/1aPNPebGiVkKp3UPf2EifvaY0W25-Sppe</g:image_link>
+  <g:availability>in_stock</g:availability>
+  <g:price>1000.00 ARS</g:price>
+  <g:condition>new</g:condition>
+  <g:identifier_exists>no</g:identifier_exists>
+  <g:product_type>LIBRERIA</g:product_type>
+  <g:custom_label_0>LIBRERIA</g:custom_label_0>
+</item>
+<item>
+  <g:id>7009</g:id>
+  <g:title>Birome x10Colores Avengers</g:title>
+  <g:description>Birome x10Colores Avengers — Libreria. Venta en CASA LUMA. Envíos a todo el país.</g:description>
+  <g:link>https://casaluma9.github.io/casaluma/producto/7009-birome-x10colores-avengers/</g:link>
+  <g:image_link>https://lh3.googleusercontent.com/d/1YdJNFknunn2xm51dPfLxQF8jPdwHzxBN</g:image_link>
+  <g:availability>in_stock</g:availability>
+  <g:price>1000.00 ARS</g:price>
+  <g:condition>new</g:condition>
+  <g:identifier_exists>no</g:identifier_exists>
+  <g:product_type>LIBRERIA</g:product_type>
+  <g:custom_label_0>LIBRERIA</g:custom_label_0>
+</item>
+<item>
+  <g:id>PRD-1798565387011</g:id>
+  <g:title>Mini Ventilador De Mano Moño</g:title>
+  <g:description>Mini Ventilador De Mano Moño — Jugueteria. Venta en CASA LUMA. Envíos a todo el país.</g:description>
+  <g:link>https://casaluma9.github.io/casaluma/producto/PRD-1798565387011-mini-ventilador-de-mano-mono/</g:link>
+  <g:image_link>https://lh3.googleusercontent.com/d/1XeTjwNh-f3aN8rj2HJxmfuG3FLMvFAyk</g:image_link>
+  <g:availability>in_stock</g:availability>
+  <g:price>2100.00 ARS</g:price>
+  <g:condition>new</g:condition>
+  <g:identifier_exists>no</g:identifier_exists>
+  <g:product_type>JUGUETERIA</g:product_type>
+  <g:custom_label_0>JUGUETERIA</g:custom_label_0>
+</item>
+<item>
+  <g:id>PRD-1798565449355</g:id>
+  <g:title>Mini Ventilador De Mano Rana</g:title>
+  <g:description>Mini Ventilador De Mano Rana — Jugueteria. Venta en CASA LUMA. Envíos a todo el país.</g:description>
+  <g:link>https://casaluma9.github.io/casaluma/producto/PRD-1798565449355-mini-ventilador-de-mano-rana/</g:link>
+  <g:image_link>https://lh3.googleusercontent.com/d/1MFEOMmnrx9G8AWRs0DcGMZnURsoWJWI5</g:image_link>
+  <g:availability>in_stock</g:availability>
+  <g:price>1500.00 ARS</g:price>
+  <g:condition>new</g:condition>
+  <g:identifier_exists>no</g:identifier_exists>
+  <g:product_type>JUGUETERIA</g:product_type>
+  <g:custom_label_0>JUGUETERIA</g:custom_label_0>
+</item>
+<item>
+  <g:id>DC058</g:id>
+  <g:title>Termo Media Manija Afa 1L</g:title>
+  <g:description>Termo Media Manija Afa 1L — Termicos. Venta en CASA LUMA. Envíos a todo el país.</g:description>
+  <g:link>https://casaluma9.github.io/casaluma/producto/DC058-termo-media-manija-afa-1l/</g:link>
+  <g:image_link>https://lh3.googleusercontent.com/d/1vhAIUFE-62eg-9RkalKPoi-SwvJDmMXa</g:image_link>
+  <g:availability>in_stock</g:availability>
+  <g:price>21000.00 ARS</g:price>
+  <g:condition>new</g:condition>
+  <g:identifier_exists>no</g:identifier_exists>
+  <g:product_type>TERMICOS</g:product_type>
+  <g:custom_label_0>TERMICOS</g:custom_label_0>
 </item>
 </channel>
 </rss>
