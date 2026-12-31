@@ -170,49 +170,7 @@ async function cargarConfigCliente() {
 const CANTIDAD_PRODUCTOS_NUEVOS = 8;
 
 // Versión de la página pública (se ve en la consola y viaja en los informes de error)
-const VERSION_CATALOGO = "2.8.4";
-
-/* =====================================================================
-   v2.8.4: BOOTSTRAP SIEMPRE DISPONIBLE PARA LOS MODALES
-   Si bootstrap.min.js no llegaba (CDN caído o bloqueado, datos móviles
-   lentos, bloqueadores), tocar un producto tiraba "bootstrap is not
-   defined" y no se abría nada: ni la ficha, ni el carrito, ni el pedido.
-   Ahora la copia es del propio sitio y, si igual falta, se carga en el
-   momento (copia local y después el CDN) antes de abrir el modal.
-===================================================================== */
-const FUENTES_BOOTSTRAP = ["vendor/bootstrap/bootstrap.min.js?v=5.3.3", "https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.min.js"];
-let _promesaBootstrap = null;
-function cargarBootstrap(){
-    if(typeof bootstrap !== "undefined") return Promise.resolve();
-    if(_promesaBootstrap) return _promesaBootstrap;
-    _promesaBootstrap = (async () => {
-        for(const src of FUENTES_BOOTSTRAP){
-            try{
-                await new Promise((ok, mal) => {
-                    const s = document.createElement("script");
-                    s.src = src; s.onload = ok; s.onerror = mal;
-                    document.head.appendChild(s);
-                });
-                if(typeof bootstrap !== "undefined") return;
-            }catch(e){ /* probar la siguiente */ }
-        }
-        throw new Error("No se pudo cargar bootstrap");
-    })();
-    _promesaBootstrap.catch(() => { _promesaBootstrap = null; });
-    return _promesaBootstrap;
-}
-/** Abre un modal; si Bootstrap todavía no está, lo carga primero */
-function mostrarModal(el){
-    if(!el) return;
-    if(typeof bootstrap !== "undefined"){ bootstrap.Modal.getOrCreateInstance(el).show(); return; }
-    cargarBootstrap()
-        .then(() => bootstrap.Modal.getOrCreateInstance(el).show())
-        .catch(() => alert("No se pudo abrir esta ventana: revisá tu conexión y recargá la página."));
-}
-/** Cierra un modal si está abierto (sin Bootstrap no pudo haberse abierto) */
-function ocultarModal(el){
-    if(el && typeof bootstrap !== "undefined") bootstrap.Modal.getInstance(el)?.hide();
-}
+const VERSION_CATALOGO = "3.2.5";
 try{ console.info("[catálogo] versión " + VERSION_CATALOGO); }catch(e){}
 
 // Días que dura el cartel "Nuevo" desde que se agregó el producto (FECHA_ALTA).
@@ -489,7 +447,7 @@ async function cargarProductos(){
     // guardado y se actualiza en segundo plano (así no espera al servidor).
     const previo = leerCatalogoLocal();
     if(previo){
-        procesarProductos(previo);
+        if(!estado.productos.length) procesarProductos(previo);
         // Ya hay algo para mostrar: se quita la pantalla de carga al instante
         quitarPantallaCarga();
     }else{
@@ -519,6 +477,7 @@ async function cargarProductos(){
             throw new Error("Respuesta inválida del catálogo");
         }
 
+        document.getElementById("avisoT").hidden=true;
         guardarCatalogoLocal(data.productos);
         procesarProductos(data.productos);
 
@@ -526,6 +485,7 @@ async function cargarProductos(){
 
         console.error(err);
 
+        if(previo) tienda.aviso("No pudimos actualizar el catálogo. Estás viendo la última copia guardada.");
         if(!previo){
             mostrarErrorCatalogo();
             mostrarToast("No pudimos cargar el catálogo. Revisá tu conexión y volvé a intentar.", "error");
@@ -570,7 +530,7 @@ function procesarProductos(listaProductos){
                 .slice(0, CANTIDAD_PRODUCTOS_NUEVOS)
                 .filter(p => Number(String(p.STOCK).trim()) > 0)
                 .forEach(p => codigosNuevos.add(String(p.CODIGO)));
-        } else {
+        } else if(!listaProductos.some(p => p.FECHA_ALTA !== undefined || Number(p._FILA)>0)){
             // Backend sin actualizar (no manda _FILA): comportamiento anterior.
             productosConStock
                 .slice(-CANTIDAD_PRODUCTOS_NUEVOS)
@@ -599,7 +559,8 @@ function procesarProductos(listaProductos){
             return 0;
         });
 
-        renderChips();
+        // El servidor entrega el orden del panel antes de destacar novedades.
+        tienda.categorias(productosConStock);
         aplicarFiltros();
 }
 
@@ -607,26 +568,8 @@ function procesarProductos(listaProductos){
    CATEGORÍAS (CHIPS)
 ========================================================= */
 
-function renderChips(){
-
-    const categorias = [...new Set(
-        estado.productos
-        .map(p => String(p.CATEGORIA || "").trim())
-        .filter(Boolean)
-    )];
-
-    const cont = document.getElementById("categoria-chips");
-
-    let html = `<button type="button" class="chip active" data-cat="">Todas</button>`;
-
-    categorias.forEach(cat=>{
-        html += `<button type="button" class="chip" data-cat="${escapeHtml(cat)}">${escapeHtml(cat)}</button>`;
-    });
-
-    cont.innerHTML = html;
-}
-
-function limpiarFiltros(){
+function limpiarFiltros(render=true){
+    tienda.modo = "all";
 
     estado.categoria = "";
     estado.busqueda = "";
@@ -640,12 +583,8 @@ function limpiarFiltros(){
     document.getElementById("precio-max").value = "";
     document.getElementById("precio-clear").classList.remove("visible");
 
-    document.querySelectorAll("#categoria-chips .chip").forEach(c => c.classList.remove("active"));
-
-    const todas = document.querySelector('#categoria-chips .chip[data-cat=""]');
-    if(todas) todas.classList.add("active");
-
-    aplicarFiltros();
+    if(render) tienda.actualizarEnlace("");
+    if(render) aplicarFiltros();
 }
 
 /* =========================================================
@@ -715,7 +654,7 @@ function aplicarFiltros(){
 
     actualizarBotonFiltrosMovil();
 
-    let lista = estado.productos;
+    let lista = tienda.filtrar(estado.productos);
 
     if(estado.categoria){
         lista = lista.filter(p => String(p.CATEGORIA || "").trim() === estado.categoria);
@@ -723,7 +662,7 @@ function aplicarFiltros(){
 
     if(estado.busqueda){
         const terminos = normalizarBusqueda(estado.busqueda).split(/\s+/).filter(Boolean);
-        lista = lista.filter(p => terminos.every(t => (p._busqueda || "").includes(t)));
+        lista = tienda.buscar(lista, terminos);
     }
 
     if(estado.precioMin !== null){
@@ -734,6 +673,7 @@ function aplicarFiltros(){
         lista = lista.filter(p => Number(p.PRECIO) <= estado.precioMax);
     }
 
+    tienda.titulo();
     lista = ordenarLista(lista);
 
     // Se guarda la lista visible actual, para que el botón de descarga
@@ -791,21 +731,26 @@ function ordenarProductos(){
 }
 
 function buscarProductos(){
-
     clearTimeout(debounceTimer);
-
-    debounceTimer = setTimeout(()=>{
-
-        const texto = document.getElementById("search").value.toLowerCase().trim();
-
-        estado.busqueda = texto;
-
-        document.getElementById("search-clear").classList.toggle("visible", texto.length > 0);
-
-        aplicarFiltros();
-
-    }, 250);
+    debounceTimer = setTimeout(aplicarBusqueda, 250);
 }
+
+function aplicarBusqueda(){
+    const texto = document.getElementById("search").value.toLowerCase().trim();
+    estado.busqueda = texto;
+    if(texto) tienda.modo = "all";
+    document.getElementById("search-clear").classList.toggle("visible", !!texto);
+    aplicarFiltros();
+    if(texto) tienda.irAResultados();
+}
+
+document.getElementById("search").addEventListener("keydown", event => {
+    if(event.key !== "Enter" || event.isComposing) return;
+    event.preventDefault();
+    clearTimeout(debounceTimer);
+    event.currentTarget.blur();
+    aplicarBusqueda();
+});
 
 function limpiarBusqueda(){
 
@@ -869,11 +814,12 @@ function mostrarProductos(lista){
             <div class="card-product h-100" data-code="${codigo}" data-action="quickview">
 
                 ${String(p.DESTACADO || "").trim().toUpperCase() === "SI"
-                    ? `<div class="ribbon-destacado">⭐ DESTACADO</div>`
-                    : (p._esNuevo ? `<div class="ribbon-nuevo">🆕 NUEVO</div>` : "")}
+                    ? `<div class="ribbon-destacado">Destacado</div>`
+                    : (p._esNuevo ? `<div class="ribbon-nuevo">Nuevo</div>` : "")}
 
-                ${String(p.OFERTA || "").trim().toUpperCase() === "SI" ? `<div class="ribbon-oferta">🔥 OFERTA</div>` : ""}
+                ${String(p.OFERTA || "").trim().toUpperCase() === "SI" ? `<div class="ribbon-oferta">Oferta</div>` : ""}
 
+                ${tienda.corazon(p)}
                 <div class="card-img-wrap">
                     <a href="${href}" class="card-link" data-action="quickview" tabindex="-1" aria-hidden="true">
                         <img
@@ -913,7 +859,7 @@ function mostrarProductos(lista){
                     </div>
 
                     <button type="button" class="btn btn-primary" data-action="agregar">
-                        🛒 Agregar
+                        ＋ Agregar al carrito
                     </button>` : `
                     <button type="button" class="btn btn-success" data-action="consultar-precio">
                         💬 Consultar precio
@@ -950,7 +896,8 @@ function mostrarProductos(lista){
     const agregarPagina = () => {
         if (miGen !== _renderGenCatalogo || mostrados >= lista.length) return;
         const fin = Math.min(mostrados + POR_PAGINA, lista.length);
-        const html = lista.slice(mostrados, fin).map(tarjetaHtml).join("");
+        const html = lista.slice(mostrados, fin).map((p,i)=>
+            (tienda.destacados && mostrados+i===tienda.destacados ? '<h2 class="col-12 subT">Catálogo</h2>' : '')+tarjetaHtml(p)).join("");
         if (mostrados === 0) {
             container.innerHTML = html;
         } else {
@@ -1002,6 +949,7 @@ document.getElementById("productos").addEventListener("click", function(e){
 
     switch(actionEl.dataset.action){
 
+        case "favorito": tienda.favorito(codigo,actionEl); break;
         case "qty-plus":
             const stockMax = Number(String(producto.STOCK ?? "").trim()) || 0;
             const qtyActual = parseInt(qtyInput.value) || 1;
@@ -1029,20 +977,6 @@ document.getElementById("productos").addEventListener("click", function(e){
             abrirQuickView(producto);
             break;
     }
-});
-
-/* Delegación de clics en los chips de categoría */
-document.getElementById("categoria-chips").addEventListener("click", function(e){
-
-    const btn = e.target.closest(".chip");
-    if(!btn) return;
-
-    document.querySelectorAll("#categoria-chips .chip").forEach(c => c.classList.remove("active"));
-    btn.classList.add("active");
-
-    estado.categoria = btn.dataset.cat || "";
-
-    aplicarFiltros();
 });
 
 /* =========================================================
@@ -1245,7 +1179,7 @@ function abrirQuickView(producto, actualizarUrl){
     {
         const btnQv = document.getElementById("qv-agregar");
         const stepperQv = document.getElementById("qv-cantidad")?.closest(".qty-stepper");
-        if(btnQv) btnQv.textContent = tienePrecio(producto) ? "🛒 Agregar al carrito" : "💬 Consultar precio por WhatsApp";
+        if(btnQv) btnQv.textContent = tienePrecio(producto) ? "＋ Agregar al carrito" : "💬 Consultar precio por WhatsApp";
         if(stepperQv) stepperQv.classList.toggle("d-none", !tienePrecio(producto));
     }
 
@@ -1281,7 +1215,8 @@ function abrirQuickView(producto, actualizarUrl){
 
     if(actualizarUrl) actualizarURLProducto(producto);
 
-    mostrarModal(document.getElementById("quickViewModal"));
+    const modal = bootstrap.Modal.getOrCreateInstance(document.getElementById("quickViewModal"));
+    modal.show();
 }
 
 /**
@@ -1571,8 +1506,8 @@ function restaurarURLBase(){
 
     restaurarSchemaNegocio();
 
-    if(window.location.href !== urlBase){
-        history.pushState({}, "", urlBase);
+    if(new URLSearchParams(location.search).has("producto")){
+        history.replaceState({}, "", tienda.urlCategoria(estado.categoria));
     }
 }
 
@@ -1590,7 +1525,9 @@ window.addEventListener("popstate", function(){
     const codigoParam = new URLSearchParams(window.location.search).get("producto");
 
     if(!codigoParam){
-        ocultarModal(document.getElementById("quickViewModal"));
+        const modal = bootstrap.Modal.getInstance(document.getElementById("quickViewModal"));
+        if(modal) modal.hide();
+        abrirCategoriaDesdeURL(true);
         return;
     }
 
@@ -1612,20 +1549,14 @@ function abrirProductoDesdeURL(){
 
 // ?categoria=slug → filtra el catálogo por esa categoría. Lo usan los enlaces
 // "abrir esta categoría en el catálogo" de las páginas /categoria/<slug>/.
-function abrirCategoriaDesdeURL(){
-
-    const params = new URLSearchParams(window.location.search);
-    const param = params.get("categoria");
-    if(!param || params.get("producto")) return;
-
-    const slug = generarSlug(param);
-    const categoria = [...new Set(estado.productos.map(p => String(p.CATEGORIA || "").trim()))]
-        .find(c => c && generarSlug(c) === slug);
-    if(!categoria) return;
-
-    estado.categoria = categoria;
-    document.querySelectorAll("#categoria-chips .chip").forEach(c => c.classList.toggle("active", c.dataset.cat === categoria));
-    aplicarFiltros();
+function abrirCategoriaDesdeURL(historial=false){
+    const param=new URLSearchParams(location.search).get("categoria");
+    if(!param && !historial)return;
+    const categoria=param && tienda.desdeParametro(param);
+    if(param && !categoria){
+        mostrarToast("Esta categoría no tiene productos disponibles en este momento.", "info");
+    }
+    tienda.seleccionar(categoria || "",false);
 }
 
 // ?producto=CODIGO-slug → producto. El código puede tener guiones
@@ -1680,7 +1611,8 @@ document.getElementById("qv-agregar").addEventListener("click", function(){
 
     agregarAlCarrito(qvProductoActual, cantidad, qvColorSeleccionado, imagenActual);
 
-    ocultarModal(document.getElementById("quickViewModal"));
+    const modal = bootstrap.Modal.getInstance(document.getElementById("quickViewModal"));
+    if(modal) modal.hide();
 });
 
 /**
@@ -1896,6 +1828,7 @@ function actualizarContador(){
     const totalPrecio = estado.carrito.reduce((acc,item) => acc + (item.PRECIO * item.cantidad), 0);
 
     document.getElementById("cart-count").innerText = cantidadTotal;
+    tienda.carrito(cantidadTotal);
 
     const mcb = document.getElementById("mobile-cart-bar");
 
@@ -2273,7 +2206,9 @@ function abrirCarrito(){
     btnCheckout.disabled = estado.carrito.length === 0;
 
     const modalElement = document.getElementById("cartModal");
-    mostrarModal(modalElement);
+    const modal = bootstrap.Modal.getOrCreateInstance(modalElement);
+
+    modal.show();
 
     if(estado.carrito.length > 0) prepararServidorParaPedido();
 }
@@ -2568,7 +2503,7 @@ function mostrarPedidoRecibido(datos){
         btnWa.classList.replace("btn-success", "btn-outline-success");
     } else {
         cajaPago.classList.add("d-none");
-        textoPr.textContent = "Tu pedido ya quedó registrado. Envianos el detalle por WhatsApp para coordinar el pago y el envío.";
+        textoPr.textContent = "Tu pedido quedó registrado. El stock se reserva al cobrar o preparar. Envianos el detalle por WhatsApp para coordinar el pago y el envío.";
         btnWa.textContent = "Enviar por WhatsApp";
         btnWa.classList.replace("btn-outline-success", "btn-success");
     }
@@ -2577,14 +2512,14 @@ function mostrarPedidoRecibido(datos){
         avisoPago.textContent = "No pudimos abrir el pago online (" + datos.errorPago.replace(/\.$/, "") + "). Coordiná el pago por WhatsApp.";
     }
     document.getElementById("prVerEstado").onclick = () => {
-        ocultarModal(document.getElementById("pedidoRecibidoModal"));
+        bootstrap.Modal.getInstance(document.getElementById("pedidoRecibidoModal"))?.hide();
         abrirConsultaPedido();
         setTimeout(() => {
             const id = document.getElementById("consultaPedidoId"), dni = document.getElementById("consultaDni");
             if(id) id.value = datos.pedidoId; if(dni) dni.value = datos.dni || "";
         }, 350);
     };
-    mostrarModal(document.getElementById("pedidoRecibidoModal"));
+    bootstrap.Modal.getOrCreateInstance(document.getElementById("pedidoRecibidoModal")).show();
 }
 
 /** Puts the checkout button into its "sending" state: spinner, disabled, locked */
@@ -2730,7 +2665,7 @@ async function procesarRetornoDePago(){
     if(!dni){ try{ dni = (JSON.parse(localStorage.getItem(CLAVE_DATOS_CLIENTE) || "{}") || {}).clienteDni || ""; }catch(e){} }
 
     const modalEl = document.getElementById("pagoResultadoModal");
-    if(!modalEl) return;
+    if(!modalEl || typeof bootstrap === "undefined") return;
     const icono = document.getElementById("pagoResIcono");
     const titulo = document.getElementById("pagoResultadoTitulo");
     const texto = document.getElementById("pagoResTexto");
@@ -2738,7 +2673,7 @@ async function procesarRetornoDePago(){
     const btnWhatsapp = document.getElementById("pagoResWhatsapp");
     document.getElementById("pagoResNumero").textContent = pedidoId;
     document.getElementById("pagoResVerEstado").onclick = () => {
-        ocultarModal(modalEl);
+        bootstrap.Modal.getInstance(modalEl)?.hide();
         abrirConsultaPedido();
         setTimeout(() => {
             const id = document.getElementById("consultaPedidoId"), d = document.getElementById("consultaDni");
@@ -2755,7 +2690,7 @@ async function procesarRetornoDePago(){
         else btnWhatsapp.classList.add("d-none");
     };
     mostrar("pendiente", "Verificando tu pago…", "Estamos confirmando el pago con " + (NOMBRE_METODO_PAGO[pendiente.metodo] || "el medio de pago") + ". Esto puede tardar unos segundos.", false);
-    mostrarModal(modalEl);
+    bootstrap.Modal.getOrCreateInstance(modalEl).show();
 
     if(!dni){
         mostrar("pendiente", "Volviste del pago", "Para ver si el pago se acreditó, consultá el estado del pedido con tu DNI.", false);
@@ -3075,7 +3010,8 @@ Subtotal del pedido: $${formatearPrecio(subtotalPedido)}
         document.getElementById("cart-total").innerText = "0";
 
         const modalElement = document.getElementById("cartModal");
-        ocultarModal(modalElement);
+        const modal = bootstrap.Modal.getInstance(modalElement);
+        if(modal) modal.hide();
 
         // Recién ahora hace falta el número de WhatsApp: si la configuración
         // todavía estaba cargando, se espera acá (en paralelo con el envío).
@@ -3240,6 +3176,7 @@ function aplicarConfigApariencia(cfg){
             }
         }catch(errTemp){ console.warn("Tema de temporada:", errTemp); }
 
+        aplicarBannerTop([cfg.bannerTopMensajes || "", window.__temporadaCartel || ""].filter(Boolean).join("\n"));
         // --- Título / subtítulo del banner ---
         // Si vienen vacíos desde Configuración, se ocultan del todo (en vez
         // de dejar el texto de respaldo del HTML para siempre) — pensado
@@ -3271,6 +3208,10 @@ function aplicarConfigApariencia(cfg){
         // --- Imagen de fondo del banner (opcional) ---
         const heroEl = document.getElementById("hero");
 
+        if(heroEl && !cfg.bannerImagen){
+            heroEl.style.removeProperty("--hero-bg-img");
+            heroEl.classList.remove("hero--imagen","hero--sin-degradado");
+        }
         if(heroEl && cfg.bannerImagen){
             // El banner incluido en el sitio tiene versión WebP (≈75 KB en
             // vez de ≈200 KB): se usa si el navegador la soporta.
@@ -3287,7 +3228,7 @@ function aplicarConfigApariencia(cfg){
             // oscurecido que existe solo para que ese texto se lea bien
             // sobre la foto — así la imagen del banner se ve nítida, sin
             // ningún velo encima.
-            heroEl.classList.toggle("hero--sin-degradado", tituloVacio);
+            heroEl.classList.toggle("hero--sin-degradado", tituloVacio && !cfg.bannerSubtitulo);
         }
 
         // --- Título de la pestaña del navegador ---
@@ -3301,6 +3242,7 @@ function aplicarConfigApariencia(cfg){
         }
 
         // --- Sección "Beneficios" (chips bajo el banner) ---
+        tienda.config(cfg);
         aplicarBeneficios(cfg);
 
     }catch(err){
@@ -3349,14 +3291,16 @@ function aplicarBeneficios(cfg){
     }
 
     // --- Instagram ---
-    const instagramRaw = (cfg.beneficioInstagramUrl || "").trim();
+    const instagramRaw = String(cfg.beneficioInstagramUrl || "").trim();
     // Puede ser "@usuario" (solo texto, sin link) o una URL http(s); nunca javascript:
     const instagramUrl = (/^[a-z][a-z0-9+.-]*:/i.test(instagramRaw) && !urlHttpSegura(instagramRaw)) ? "" : instagramRaw;
     const instagramEl = document.getElementById("beneficio-instagram");
     const instagramTextoEl = document.getElementById("beneficio-instagram-texto");
 
     if(instagramEl && instagramTextoEl && instagramUrl){
-        instagramEl.href = instagramUrl;
+        instagramEl.href = esLinkValido(instagramUrl)
+            ? (/^https?:/i.test(instagramUrl) ? instagramUrl : "https://"+instagramUrl)
+            : "https://www.instagram.com/"+encodeURIComponent(instagramUrl.replace(/^@/,""))+"/";
         // Si pegaron solo "@usuario" o "usuario", se usa como texto;
         // si es una URL completa, se muestra "Instagram" como texto fijo.
         instagramTextoEl.textContent = instagramUrl.startsWith("http")
@@ -3366,7 +3310,7 @@ function aplicarBeneficios(cfg){
     configurarChipBeneficio("beneficio-instagram-wrap", !!instagramUrl);
 
     // --- Teléfono 1 ---
-    const tel1 = (cfg.beneficioTelefono1 || "").trim();
+    const tel1 = String(cfg.beneficioTelefono1 || "").trim();
     const tel1El = document.getElementById("beneficio-telefono1");
     const tel1TextoEl = document.getElementById("beneficio-telefono1-texto");
 
@@ -3377,7 +3321,7 @@ function aplicarBeneficios(cfg){
     configurarChipBeneficio("beneficio-telefono1-wrap", !!tel1);
 
     // --- Teléfono 2 ---
-    const tel2 = (cfg.beneficioTelefono2 || "").trim();
+    const tel2 = String(cfg.beneficioTelefono2 || "").trim();
     const tel2El = document.getElementById("beneficio-telefono2");
     const tel2TextoEl = document.getElementById("beneficio-telefono2-texto");
 
@@ -3388,7 +3332,7 @@ function aplicarBeneficios(cfg){
     configurarChipBeneficio("beneficio-telefono2-wrap", !!tel2);
 
     // --- Dirección: chip que abre el modal de ubicación ---
-    const direccion = (cfg.beneficioDireccion || "").trim();
+    const direccion = String(cfg.beneficioDireccion || cfg.direccion || "").trim();
     const direccionTextoEl = document.getElementById("beneficio-direccion-texto");
 
     if(direccionTextoEl && direccion){
@@ -3447,17 +3391,15 @@ function aplicarBeneficios(cfg){
     // --- Textos libres (si el contenido es un link, se muestra como
     // botón clickable con el nombre de la red social detectada en vez
     // del texto plano original) ---
-    const texto1 = (cfg.beneficioTextoLibre1 || "").trim();
+    const texto1 = String(cfg.beneficioTextoLibre1 || "").trim();
     renderBeneficioTextoLibre("beneficio-texto1-wrap", texto1);
     configurarChipBeneficio("beneficio-texto1-wrap", !!texto1);
 
-    const texto2 = (cfg.beneficioTextoLibre2 || "").trim();
+    const texto2 = String(cfg.beneficioTextoLibre2 || "").trim();
     renderBeneficioTextoLibre("beneficio-texto2-wrap", texto2);
     configurarChipBeneficio("beneficio-texto2-wrap", !!texto2);
 
-    // El cartel del tema de temporada va primero en la franja de arriba
-    aplicarBannerTop([window.__temporadaCartel || "", cfg.bannerTopMensajes || ""].filter(Boolean).join("\n"));
-
+    document.querySelector(".beneficios").hidden = !document.querySelector("#beneficios-row > :not(.d-none)");
     // Pedido mínimo configurable
     const minimoConfigurado = Number(cfg.pedidoMinimo);
     if(!isNaN(minimoConfigurado) && minimoConfigurado >= 0){
@@ -3489,6 +3431,11 @@ function aplicarBeneficios(cfg){
  * rota entre ellos cada pocos segundos con un fade simple.
  */
 let bannerTopIntervalId = null;
+if(window.ResizeObserver){
+    new ResizeObserver(([entry])=>{
+        document.documentElement.style.setProperty("--top-banner-h",entry.target.offsetHeight+"px");
+    }).observe(document.getElementById("top-banner"));
+}
 
 function aplicarBannerTop(mensajesTexto){
     const banner = document.getElementById("top-banner");
@@ -3501,7 +3448,7 @@ function aplicarBannerTop(mensajesTexto){
     }
 
     const mensajes = String(mensajesTexto || "")
-        .split("\n")
+        .split(/\r\n?|\n|\\n/)
         .map(m => m.trim())
         .filter(m => m.length > 0);
 
@@ -3667,6 +3614,16 @@ async function descargarCatalogoPDF(){
     if(grilla && !grilla.children.length) mostrarSkeleton();
     quitarPantallaCarga();
   }, 6000);
+  const copiaInicial = leerCatalogoLocal();
+  if(copiaInicial){
+    try {
+      const previa = JSON.parse(localStorage.getItem(CLAVE_CACHE_CONFIG)||"null");
+      if(previa) aplicarConfigApariencia(previa);
+      procesarProductos(copiaInicial);
+      tienda.aviso("Actualizando precios y disponibilidad…");
+      quitarPantallaCarga();
+    } catch(e){console.warn("No se pudo mostrar la copia guardada",e)}
+  }
   await cargarConfigCliente();
   apariencaCargadaPromise = aplicarApariencia();
   actualizarContador();
@@ -3684,7 +3641,8 @@ async function descargarCatalogoPDF(){
 
 function abrirConsultaPedido() {
   resetConsultaPedido();
-  mostrarModal(document.getElementById("modalConsultaPedido"));
+  const modal = bootstrap.Modal.getOrCreateInstance(document.getElementById("modalConsultaPedido"));
+  modal.show();
   setTimeout(() => document.getElementById("consultaPedidoId").focus(), 300);
 }
 
@@ -3700,12 +3658,44 @@ function resetConsultaPedido() {
   btn.textContent = "Consultar";
 }
 
-const ESTADO_COLOR = {
-  NUEVO:      { bg:"#fef9ec", color:"#b45309", texto:"Nuevo" },
-  PREPARANDO: { bg:"#eaf1ff", color:"#2563eb", texto:"Preparando" },
-  ENVIADO:    { bg:"#eafaf0", color:"#16a34a", texto:"Enviado" },
-  CANCELADO:  { bg:"#fdecec", color:"#dc2626", texto:"Cancelado" }
-};
+/** "28/12 · 10:30" a partir de una fecha ISO o "yyyy-MM-dd HH:mm:ss"; vacío si no hay. */
+function fechaPasoPedido(valor) {
+  if (!valor) return "";
+  const d = new Date(String(valor).replace(/^(\d{4}-\d{2}-\d{2}) /, "$1T"));
+  if (isNaN(d)) return "";
+  return d.toLocaleDateString("es-AR", { day: "2-digit", month: "2-digit" }) + " · " +
+         d.toLocaleTimeString("es-AR", { hour: "2-digit", minute: "2-digit", hour12: false });
+}
+
+/** Línea de tiempo del pedido, al estilo del seguimiento de un correo. */
+function lineaTiempoPedido(p) {
+  const paso = (titulo, detalle, fecha, hecho) => ({ titulo, detalle, fecha, hecho });
+  const recibido = paso("Pedido recibido", "Ya tenemos tu pedido.", p.FECHA, true);
+  let pasos;
+  if (p.ESTADO === "CANCELADO") {
+    pasos = [recibido, { ...paso("Pedido cancelado", "Si tenés dudas, escribinos.", p.FECHA_CANCELADO, true), cancelado: true }];
+  } else {
+    const enviado = p.ESTADO === "ENVIADO";
+    const preparando = enviado || p.ESTADO === "PREPARANDO" || p.COMPROBADO;
+    pasos = [recibido,
+      paso("En preparación", "Estamos armando tu pedido.", p.FECHA_PREPARANDO, preparando),
+      paso("Comprobado", "Revisamos tus productos.", p.COMPROBADO ? p.FECHA_COMPROBADO : "", !!p.COMPROBADO),
+      paso("Enviado", p.EMPRESA ? "Va por " + p.EMPRESA + "." : "Tu pedido está en camino.", p.FECHA_ENVIADO, enviado)];
+    // Enviado sin comprobar: no se muestra un paso que no se hizo
+    if (enviado && !p.COMPROBADO) pasos.splice(2, 1);
+  }
+  const ultimo = pasos.map(x => x.hecho).lastIndexOf(true);
+  return `<ol class="seguimiento">${pasos.map((x, i) => {
+    const clases = [x.hecho ? "hecho" : "pendiente", i === ultimo ? "actual" : "", x.cancelado ? "cancelado" : ""].join(" ").trim();
+    const fecha = x.hecho ? fechaPasoPedido(x.fecha) : "";
+    return `<li class="${clases}"${i === ultimo ? ' aria-current="step"' : ""}>
+      <span class="punto" aria-hidden="true">${x.cancelado ? "✕" : (x.hecho ? "✓" : "")}</span>
+      <div><strong>${escapeHtml(x.titulo)}</strong>${x.hecho ? "" : '<span class="visually-hidden"> (pendiente)</span>'}
+        ${x.hecho ? `<small>${escapeHtml(x.detalle)}</small>` : ""}
+        ${fecha ? `<time>${escapeHtml(fecha)}</time>` : ""}</div>
+    </li>`;
+  }).join("")}</ol>`;
+}
 
 async function ejecutarConsultaPedido() {
   // Pedidos nuevos: 1001, 1002…; los viejos (PED-xxxxxx) también se encuentran
@@ -3743,7 +3733,6 @@ async function ejecutarConsultaPedido() {
     }
 
     const { pedido, items } = data;
-    const estado = ESTADO_COLOR[pedido.ESTADO] || { bg:"#f4f4f4", color:"#333", texto: pedido.ESTADO };
     const simbolo = String(pedido.MONEDA || "ARS").toUpperCase() === "USD" ? "US$" : "$";
     const fecha = pedido.FECHA ? new Date(pedido.FECHA).toLocaleDateString("es-AR", {day:"2-digit", month:"2-digit", year:"numeric"}) : "—";
 
@@ -3759,11 +3748,10 @@ async function ejecutarConsultaPedido() {
     document.getElementById("consultaResultadoBody").innerHTML = `
       <div style="border-radius:12px;background:#f7f8fa;padding:16px;margin-bottom:12px;">
         <div style="font-size:11px;font-weight:700;color:#6b7585;letter-spacing:.06em;text-transform:uppercase;margin-bottom:4px;">${escapeHtml(pedido.PEDIDO_ID)} · ${escapeHtml(fecha)}</div>
-        <div style="font-size:17px;font-weight:800;color:#0b1633;margin-bottom:8px;">${escapeHtml(pedido.NOMBRE)}</div>
-        <div style="display:inline-block;padding:4px 14px;border-radius:20px;font-size:12px;font-weight:700;background:${estado.bg};color:${estado.color};">
-          ${escapeHtml(estado.texto)}
-        </div>
+        <div style="font-size:17px;font-weight:800;color:#0b1633;">${escapeHtml(pedido.NOMBRE)}</div>
       </div>
+
+      ${lineaTiempoPedido(pedido)}
 
       ${envioHtml ? `<div style="font-size:13px;color:#6b7585;margin-bottom:4px;">📍 ${envioHtml}</div>` : ""}
       ${pedido.EMPRESA ? `<div style="font-size:13px;color:#6b7585;margin-bottom:12px;">🚚 Transporte: ${escapeHtml(pedido.EMPRESA)}</div>` : `<div style="margin-bottom:12px;"></div>`}
