@@ -21,6 +21,21 @@
 <link rel="stylesheet" href="admin.css?v=10">
 <link rel="stylesheet" href="estilos/capa-oscura.css">
 <link rel="stylesheet" href="estilos/estilos.css">
+<link rel="stylesheet" href="estilos/panel.css?v=3.2.11-importes" media="screen">
+<link rel="stylesheet" href="encuadre.css?v=3.2.11-indicador">
+<style>
+@font-face{font-family:Inter;font-weight:700;font-display:swap;src:url(inter-latin-700-normal.woff2) format("woff2")}
+#listaCampanas .portadaMarco{cursor:grab;touch-action:none;user-select:none}
+#listaCampanas .portadaMarco:active{cursor:grabbing}
+#listaCampanas .portadaMarco.movil{max-width:367px}
+#listaCampanas .portadaMarco:focus-visible{outline:3px solid #3866c9}
+#listaCampanas .edicionPortada[hidden]{display:none!important}
+#listaCampanas .zoomPortada{max-width:300px;min-width:100px;flex:1}
+</style>
+<style>
+.guia-imagen.form-text{font-size:12.5px;line-height:1.45;margin:.35rem 0 .55rem;overflow-wrap:anywhere;color:var(--bs-secondary-color,#526175)}
+.guia-imagen strong{color:inherit;font-size:inherit;font-weight:700}
+</style>
 </head>
 <!-- ===== POPUP PROMOCIONAL ===== -->
 <div id="popupPromo" style="
@@ -308,16 +323,16 @@
   <nav id="navLinks">
     <a href="#" data-target="dashboard"        onclick="mostrarSeccion('dashboard')">Inicio</a>
 
-    <div class="nav-grupo">Vender</div>
+    <div class="nav-grupo">Operación diaria</div>
     <a href="#" data-target="pos"              onclick="mostrarSeccion('pos')">Punto de Venta</a>
     <a href="#" data-target="pedidos"          onclick="mostrarSeccion('pedidos')">Pedidos web</a>
+    <a href="#" data-target="movimientosCaja"  onclick="mostrarSeccion('movimientosCaja')">Movimientos de caja</a>
+    <a href="#" data-target="cierreCaja"       onclick="mostrarSeccion('cierreCaja')">Cierre de caja</a>
+
+    <div class="nav-grupo">Ventas</div>
+    <a href="#" data-target="ventasPOS"        onclick="mostrarSeccion('ventasPOS')">Historial de ventas</a>
     <a href="#" data-target="cotizaciones"     data-solo-deposito style="display:none;" onclick="mostrarSeccion('cotizaciones')">Cotizaciones</a>
     <a href="#" data-target="cupones"          onclick="mostrarSeccion('cupones')">Cupones</a>
-
-    <div class="nav-grupo">Caja</div>
-    <a href="#" data-target="ventasPOS"        onclick="mostrarSeccion('ventasPOS')">Historial de ventas</a>
-    <a href="#" data-target="movimientosCaja"  onclick="mostrarSeccion('movimientosCaja')">Movimientos</a>
-    <a href="#" data-target="cierreCaja"       onclick="mostrarSeccion('cierreCaja')">Cierre de caja</a>
 
     <div class="nav-grupo">Mercadería</div>
     <a href="#" data-target="productos"        onclick="mostrarSeccion('productos')">Productos</a>
@@ -542,7 +557,7 @@
     </div>
     <div class="card p-3">
       <div class="pedidos-filtros">
-        <input type="text" id="buscarPedido" class="form-control form-control-sm pedidos-buscar" placeholder="Buscar por pedido, cliente, DNI o teléfono..." oninput="filtrarPedidos(); programarBusquedaPedidosAntiguos()">
+        <input type="text" id="buscarPedido" aria-label="Buscar pedido" class="form-control form-control-sm pedidos-buscar" placeholder="Buscar por pedido, cliente, DNI o teléfono..." oninput="filtrarPedidos(); programarBusquedaPedidosAntiguos()">
         <div class="pedidos-fechas" title="Para buscar pedidos de cualquier fecha, también los más viejos">
           <label>Desde <input type="date" class="form-control form-control-sm" id="pedidosDesde" onchange="filtrarPedidos(); programarBusquedaPedidosAntiguos(true)"></label>
           <label>Hasta <input type="date" class="form-control form-control-sm" id="pedidosHasta" onchange="filtrarPedidos(); programarBusquedaPedidosAntiguos(true)"></label>
@@ -571,24 +586,24 @@
   <div id="productos" class="seccion">
     <div class="page-header">
       <div><h1>Productos</h1><div class="sub">Catálogo e inventario</div></div>
-      <div class="d-flex gap-2">
+        <button class="btn btn-success alta-producto" onclick="nuevoProducto()">+ Nuevo Producto</button>
+    </div>
+    <div class="herramientas-productos" role="group" aria-label="Herramientas del catálogo">
         <button class="btn btn-outline-secondary btn-sm" id="btnMonedaVistaProductos" data-solo-deposito style="display:none;" onclick="depAlternarMonedaVista()" title="Ver los precios en dólares o en pesos">US$ / $</button>
         <button class="btn btn-outline-secondary btn-sm" onclick="actualizarCatalogoProductosManual()">↻ Actualizar</button>
-        <button class="btn btn-outline-primary btn-sm" onclick="abrirOrdenCatalogo()" title="Elegir en qué orden aparecen categorías y productos en la página">↕️ Ordenar catálogo</button>
-        <button class="btn btn-outline-secondary btn-sm" onclick="abrirHistorialProductos()" title="Quién editó stock, nombre o código de los productos, y cuándo">🕘 Historial</button>
-        <button class="btn btn-outline-secondary btn-sm" onclick="abrirPapeleraProductos()" title="Productos eliminados — se pueden restaurar">Papelera</button>
-        <button class="btn btn-success" onclick="nuevoProducto()">+ Nuevo Producto</button>
-      </div>
+        <button class="btn btn-outline-primary btn-sm" onclick="abrirOrdenCatalogo()" title="Elegir en qué orden aparecen categorías y productos en la página">Ordenar catálogo</button>
+        <button class="btn btn-outline-secondary btn-sm" onclick="abrirHistorialProductos()" title="Quién editó stock, nombre o código de los productos, y cuándo">Historial</button>
+        <button class="btn btn-outline-secondary btn-sm acceso-papelera" onclick="abrirPapeleraProductos()" title="Productos eliminados — se pueden restaurar">Papelera</button>
     </div>
 
     <div class="alert alert-info d-flex align-items-center gap-2 mb-2" id="avisoOrdenProductos" style="font-size:13px; display:none;">
       <span>↕️ Para elegir en qué orden aparecen los productos en la página, usá <a href="#" onclick="abrirOrdenCatalogo(); return false;"><strong>Ordenar catálogo</strong></a> (por categoría, con fotos). También podés arrastrar las filas desde <strong>⠿</strong>.</span>
     </div>
 
-    <div style="position:sticky; top:-26px; z-index:10; background:var(--slate-50); padding:8px 0 6px; margin:-26px -30px 0; padding-left:30px; padding-right:30px;">
+    <div class="filtros-inventario" style="position:sticky; top:-26px; z-index:10; background:var(--slate-50); padding:8px 0 6px; margin:-26px -30px 0; padding-left:30px; padding-right:30px;">
       <div class="card p-2">
         <div class="d-flex align-items-center gap-2 flex-wrap">
-          <input type="text" id="buscarProducto" class="form-control form-control-sm" style="max-width:260px"
+          <input type="text" id="buscarProducto" aria-label="Buscar producto" class="form-control form-control-sm" style="max-width:260px"
             placeholder="Buscar por código o nombre..." oninput="filtrarProductosConDemora()">
           <select id="filtroCategoriaProductos" class="form-select form-select-sm" style="max-width:180px" onchange="filtrarProductos()">
             <option value="">Todas las categorías</option>
@@ -738,13 +753,14 @@
     <div class="card p-3 mb-3" id="ocrCard">
       <h6 class="mb-2">Cargar desde foto o PDF de la lista del proveedor <span class="badge bg-secondary">gratis</span></h6>
       <div class="d-flex gap-2 flex-wrap align-items-center">
-        <input type="file" id="ocrArchivo" accept="image/*,application/pdf,.pdf" class="form-control" style="max-width:340px" onchange="ocrProcesarArchivo(event)">
+        <input type="file" id="ocrArchivo" aria-describedby="guia-ocrArchivo" accept="image/*,application/pdf,.pdf" class="form-control" style="max-width:340px" onchange="ocrProcesarArchivo(event)">
         <span id="ocrEstado" class="text-muted" style="font-size:13px;"></span>
         <label class="d-flex align-items-center gap-1 ms-auto" style="font-size:13px; cursor:pointer;" title="Muestra lo que lee el OCR y lo compara con lo esperado, sin agregar nada a la boleta ni a la base de datos">
           <input type="checkbox" id="ocrModoPrueba"> Modo prueba (no guarda nada)
         </label>
       </div>
-      <div class="progress mt-2" id="ocrProgWrap" style="height:6px; display:none;"><div class="progress-bar" id="ocrProg" style="width:0%"></div></div>
+      <div class="form-text guia-imagen" id="guia-ocrArchivo"><strong>Se recomienda 1600 × 2200 px</strong> · JPG/JPEG, PNG y WebP. También admite PDF con texto seleccionable.</div>
+<div class="progress mt-2" id="ocrProgWrap" style="height:6px; display:none;"><div class="progress-bar" id="ocrProg" style="width:0%"></div></div>
       <div class="form-text" style="font-size:11.5px;"><b>PDF:</b> se lee el texto directamente, con los valores exactos. <b>Foto:</b> de frente, con buena luz y sin sombras (mejor si es solo la tabla). Reconoce producto, código, cantidad y precio de ingreso; vas a poder revisar, corregir nombres y cargar los precios de venta antes de agregarlo a la boleta.</div>
     </div>
 
@@ -1122,14 +1138,14 @@
             <div class="trow grand"><span>Total</span><span class="money">$<span id="totalPOS">0</span></span></div>
           </div>
           <!-- 4 botones compactos en fila -->
-          <div class="pos-action-bar">
+          <div class="pos-action-bar" role="group" aria-label="Acciones del ticket">
             <button class="pos-action-btn pos-btn-finalize" id="btnFinalizarVenta" onclick="abrirModalFinalizarVenta()">Finalizar <kbd>F2</kbd></button>
             <!-- v2.8.3: cada botón dice qué hace (antes era solo el dibujo) -->
-            <button class="pos-action-btn pos-btn-print pos-btn-con-texto"   id="btnImprimirTicket" onclick="imprimirTicketThermal()" title="Imprimir el ticket sin cobrar (presupuesto)" aria-label="Imprimir el ticket sin cobrar" disabled><span aria-hidden="true">🖨️</span><span class="pos-action-lbl">Imprimir</span></button>
-            <button class="pos-action-btn pos-btn-pedido pos-btn-con-texto"  id="btnGenerarPedido"  onclick="abrirModalPedidoAdmin()" title="Guardar como pedido: no cobra y aparta el stock" aria-label="Guardar como pedido"><span aria-hidden="true">📦</span><span class="pos-action-lbl">Pedido</span></button>
-            <button class="pos-action-btn pos-btn-cotizar pos-btn-con-texto" id="btnCotizarPOS" data-solo-deposito style="display:none;" onclick="abrirCotizacionDesdePOS()" title="Cotización (A4)" aria-label="Cotización"><span aria-hidden="true">📝</span><span class="pos-action-lbl">Cotizar</span></button>
-            <button class="pos-action-btn pos-btn-traspaso pos-btn-con-texto" id="btnTraspasoPOS" data-solo-deposito style="display:none;" onclick="traspasoDesdePOS()" title="Mandar al local (traspaso)" aria-label="Traspaso al local"><span aria-hidden="true">🚚</span><span class="pos-action-lbl">Traspaso</span></button>
-            <button class="pos-action-btn pos-btn-clear pos-btn-con-texto"   id="btnVaciarTicket"   onclick="vaciarTicketPOS()"       title="Vaciar el ticket" aria-label="Vaciar el ticket"><span aria-hidden="true">🗑️</span><span class="pos-action-lbl">Vaciar</span></button>
+            <button class="pos-action-btn pos-btn-print pos-btn-con-texto"   id="btnImprimirTicket" onclick="imprimirTicketThermal()" title="Imprimir el ticket sin cobrar (presupuesto)" aria-label="Imprimir el ticket sin cobrar" disabled><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9V3h12v6M6 17H2V9h20v8h-4M6 14h12v7H6z"/></svg><span class="pos-action-lbl">Imprimir</span></button>
+            <button class="pos-action-btn pos-btn-pedido pos-btn-con-texto"  id="btnGenerarPedido"  onclick="abrirModalPedidoAdmin()" title="Guardar como pedido: no cobra; el stock sale al prepararlo" aria-label="Guardar como pedido"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16l1 14H3zM9 10V6a3 3 0 0 1 6 0v4"/></svg><span class="pos-action-lbl">Pedido</span></button>
+            <button class="pos-action-btn pos-btn-cotizar pos-btn-con-texto" id="btnCotizarPOS" data-solo-deposito style="display:none;" onclick="abrirCotizacionDesdePOS()" title="Cotización (A4)" aria-label="Cotización"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3h10l4 4v14H5zM9 11h6M9 15h4"/></svg><span class="pos-action-lbl">Cotizar</span></button>
+            <button class="pos-action-btn pos-btn-traspaso pos-btn-con-texto" id="btnTraspasoPOS" data-solo-deposito style="display:none;" onclick="traspasoDesdePOS()" title="Mandar al local (traspaso)" aria-label="Traspaso al local"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h17l-4-4M21 17H4l4 4"/></svg><span class="pos-action-lbl">Traspaso</span></button>
+            <button class="pos-action-btn pos-btn-clear pos-btn-con-texto"   id="btnVaciarTicket"   onclick="vaciarTicketPOS()"       title="Vaciar el ticket" aria-label="Vaciar el ticket"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M9 6V3h6v3M5 6l1 15h12l1-15M10 10v7m4-7v7"/></svg><span class="pos-action-lbl">Vaciar</span></button>
           </div>
         </div>
       </div>
@@ -1264,7 +1280,7 @@
             <div class="sub" style="margin:0;">Fecha del cierre</div>
             <h5 style="margin:0;" id="ccFechaLabel">—</h5>
           </div>
-          <input type="date" id="ccFechaSelector" class="form-control form-control-sm" style="max-width:160px;"
+          <input type="date" id="ccFechaSelector" aria-label="Fecha del cierre" class="form-control form-control-sm" style="max-width:160px;"
             onchange="cargarResumenCierreCaja(this.value)">
         </div>
         <div class="text-end d-flex gap-4 align-items-center">
@@ -1412,7 +1428,7 @@
     <div class="page-header">
       <div><h1>Movimientos de caja</h1><div class="sub">Ingresos y egresos manuales — retiros, gastos chicos, aportes</div></div>
       <div class="d-flex align-items-center gap-2">
-        <input type="date" id="mcFechaSelector" class="form-control form-control-sm" style="max-width:160px;" onchange="cargarMovimientosCajaHoy()">
+        <input type="date" id="mcFechaSelector" aria-label="Fecha de los movimientos" class="form-control form-control-sm" style="max-width:160px;" onchange="cargarMovimientosCajaHoy()">
         <button class="btn btn-outline-secondary btn-sm" onclick="cargarMovimientosCajaHoy()">↻ Actualizar</button>
       </div>
     </div>
@@ -1435,18 +1451,19 @@
 
     <!-- Alta rápida -->
     <div class="card p-3 mb-3">
+      <h6 class="grupo-campo">Registrar movimiento</h6>
       <div class="mc-form-row">
-        <div class="mc-tipo-toggle" id="mcTipoToggle">
+        <div class="mc-tipo-toggle" role="group" aria-label="Tipo de movimiento" id="mcTipoToggle">
           <button type="button" class="mc-tipo-btn active" data-tipo="INGRESO" onclick="elegirTipoMovimientoCaja(this,'INGRESO')">Ingreso</button>
           <button type="button" class="mc-tipo-btn" data-tipo="EGRESO" onclick="elegirTipoMovimientoCaja(this,'EGRESO')">Egreso</button>
         </div>
-        <input type="number" class="form-control" id="mcMonto" placeholder="Monto" min="0" step="1" style="max-width:130px;">
-        <select class="form-select" id="mcFormaPago" style="max-width:145px;">
+        <input type="number" class="form-control" id="mcMonto" aria-label="Monto" placeholder="Monto" min="0" step="1" style="max-width:130px;">
+        <select class="form-select" id="mcFormaPago" aria-label="Forma de pago" style="max-width:145px;">
           <option value="EFECTIVO">Efectivo</option>
           <option value="TRANSFERENCIA">Transferencia</option>
           <option value="TARJETA">Tarjeta</option>
         </select>
-        <input type="text" class="form-control" id="mcMotivo" placeholder="Motivo (ej: Retiro para el banco...)">
+        <input type="text" class="form-control" id="mcMotivo" aria-label="Motivo" placeholder="Motivo (ej: Retiro para el banco...)">
         <button class="btn btn-success" id="btnGuardarMovimientoCaja" onclick="guardarMovimientoCajaForm()">+ Registrar</button>
       </div>
     </div>
@@ -2151,11 +2168,13 @@
         <div class="row g-2 mb-3">
           <div class="col-md-6">
             <label class="form-label">Ícono del catálogo <span class="text-muted" style="font-size:11px;">(archivo icon-512.png o URL)</span></label>
-            <input type="text" class="form-control" id="cfgIconoUrl" placeholder="icon-512.png">
+            <input type="text" class="form-control" id="cfgIconoUrl" aria-describedby="guia-cfgIconoUrl" placeholder="icon-512.png">
+<div class="form-text guia-imagen" id="guia-cfgIconoUrl"><strong>Se recomienda 512 × 512 px</strong> · JPG/JPEG, PNG y WebP. Usá un ícono cuadrado.</div>
           </div>
           <div class="col-md-6">
             <label class="form-label">Ícono del botón flotante de WhatsApp</label>
-            <input type="url" class="form-control" id="cfgWhatsappIconoUrl" placeholder="https://...">
+            <input type="url" class="form-control" id="cfgWhatsappIconoUrl" aria-describedby="guia-cfgWhatsappIconoUrl" placeholder="https://...">
+<div class="form-text guia-imagen" id="guia-cfgWhatsappIconoUrl"><strong>Se recomienda 128 × 128 px</strong> · JPG/JPEG, PNG y WebP. Preferí PNG con fondo transparente.</div>
           </div>
         </div>
 
@@ -2276,12 +2295,12 @@
       <div class="card p-3 mb-3">
         <h6 style="margin-bottom:14px;">🅰️ Logo y nombre del menú lateral</h6>
         <p class="text-muted" style="font-size:12.5px; margin-top:-8px; margin-bottom:14px;">
-          Esto cambia solo lo que se ve aquí, en el menú lateral del panel — no afecta al catálogo web.
+          El menú usa el logo de Catálogo web → Logo y encabezado. Si no carga, se muestra la inicial. El nombre de este menú se configura acá.
         </p>
 
         <div class="row g-2 mb-3">
           <div class="col-3">
-            <label class="form-label">Letra/ícono</label>
+            <label class="form-label">Inicial</label>
             <input type="text" class="form-control text-center" id="cfgSidebarMark" placeholder="J" maxlength="2">
           </div>
           <div class="col-9">
@@ -2300,11 +2319,188 @@
     <!-- ===== PESTAÑA: CATÁLOGO WEB — Cómo se ve la página pública ===== -->
     <div class="cfg-tab-pane" id="cfgTab-catalogo">
 
+<div class="d-flex flex-wrap gap-2 mt-3" id="atajosWeb">
+<button class="btn btn-outline-secondary btn-sm" type="button" data-salto="webMarca">Logo y encabezado</button>
+<button class="btn btn-outline-secondary btn-sm" type="button" data-salto="webPortadas">Banner y portadas</button>
+<button class="btn btn-outline-secondary btn-sm" type="button" data-salto="webAvisos">Mensajes rotativos</button>
+<button class="btn btn-outline-secondary btn-sm" type="button" data-salto="webCats">Categorías</button>
+<button class="btn btn-outline-secondary btn-sm" type="button" data-salto="webTema">Colores</button>
+<button class="btn btn-outline-secondary btn-sm" type="button" data-salto="cardTemporada">Adornos de temporada</button></div>
+<div id="estadoVersionTienda" role="status" class="small mt-2"></div><section class="card p-3 mt-3" id="webMarca" style="scroll-margin-top:90px"><h5>Logo y encabezado</h5>
+<div class="d-flex align-items-center gap-3 mb-3 flex-wrap">
+<div id="logoVista" style="width:170px;height:84px;display:grid;place-items:center;background:white;border:1px solid #ddd;border-radius:12px;color:#142548;overflow:hidden"></div>
+<div style="flex:1;min-width:210px"><label for="logoArchivo">Subir logo del local y ajustar encuadre</label>
+<input class="form-control mb-2" type="file" id="logoArchivo" aria-describedby="guia-logoArchivo" accept="image/png,image/jpeg,image/webp">
+<label for="logoUrl">O pegar una URL pública HTTPS</label>
+<input class="form-control" type="url" id="logoUrl" aria-describedby="guia-logoArchivo" maxlength="2048" placeholder="https://…">
+<div class="form-text guia-imagen" id="guia-logoArchivo"><strong>Se recomienda 680 × 248 px</strong> · JPG/JPEG, PNG y WebP · hasta 12 MB por archivo. Para conservar la transparencia, elegí PNG.</div>
+<button type="button" class="btn btn-link btn-sm" id="sinLogo">Quitar logo y usar texto</button>
+<div id="logoInfo" class="small" role="status"></div></div></div>
+<p class="form-text">El logo reemplaza el texto y el ícono en la tienda. Si la imagen no carga, se usa el encabezado de abajo. El archivo se sube a Drive y queda visible por enlace.</p>
+
+        <div class="mb-3">
+          <label class="form-label">Texto del encabezado (navbar) <span class="text-muted" style="font-size:11px;">(opcional)</span></label>
+          <input type="text" class="form-control" id="cfgNavbarTexto" placeholder="Ej: Mi Negocio Mayorista">
+          <div class="form-text" style="font-size:11.5px;">Es el texto que aparece arriba de todo, al lado del ícono, en cualquier pantalla del catálogo.</div>
+        </div>
+
+        <div class="mb-3">
+          <label class="form-label">Ícono del encabezado <span class="text-muted" style="font-size:11px;">(opcional)</span></label>
+          <input type="text" class="form-control" id="cfgNavbarIcono" maxlength="4" style="max-width:120px;" placeholder="🏬">
+          <div class="form-text" style="font-size:11.5px;">Pegá cualquier emoji (..). Evitá un carrito o una bolsa — ya hay un botón de carrito al lado, y usar el mismo tipo de ícono para las dos cosas confunde al cliente.</div>
+        </div>
+
+        <div class="text-end mt-2"><button type="button" class="btn btn-success" onclick="guardarAparienciaForm()">Guardar apariencia</button></div></section>
+<section class="card p-3 mt-3" id="webPortadas" style="scroll-margin-top:90px"><h5>Banner y portadas</h5>
+<label for="cfgPortada" class="form-label">Qué mostrar en el inicio</label>
+<select class="form-select" id="cfgPortada">
+<option value="propia">Solo mi banner principal</option>
+<option value="auto">Automática · rotar portadas activas por fecha</option>
+<option value="sin">Sin banner ni portadas</option></select>
+<div id="modoInfo" class="form-text mb-3"></div>
+<div id="editorCampanas" class="mb-3">
+<div class="form-check form-switch mb-3">
+  <input type="checkbox" class="form-check-input" role="switch" id="incluirPrincipal" aria-describedby="ayudaPrincipal">
+  <label class="form-check-label fw-bold" for="incluirPrincipal">Incluir el banner principal en la rotación</label>
+  <div id="ayudaPrincipal" class="form-text">La imagen del banner principal se muestra primero en cada vuelta, sin título ni botón. Si falta la imagen, se omite. Podés agregar hasta 12 portadas más.</div>
+</div>
+<p>Las portadas activas se alternan cada 6 segundos en el orden de la lista. Las fechas son opcionales e inclusivas. Una categoría sin stock omite esa portada.</p>
+<datalist id="destinosTienda"></datalist><div id="listaCampanas"></div>
+<div class="d-flex flex-wrap gap-2"><button type="button" class="btn btn-primary" id="nuevaPortada">+ Nueva portada</button>
+<button type="button" class="btn btn-outline-secondary" id="plantillaVerano">Usar plantilla de verano</button></div>
+</div>
+<h6 class="mt-2">Banner principal</h6>
+<div class="mb-3">
+          <label class="form-label">Título del banner <span class="text-muted" style="font-size:11px;">(opcional)</span></label>
+          <input type="text" class="form-control" id="cfgBannerTitulo" placeholder="Ej: Mi Negocio Mayorista" oninput="actualizarPreviewBanner()">
+        </div>
+
+        <div class="mb-3">
+          <label class="form-label">Subtítulo del banner <span class="text-muted" style="font-size:11px;">(opcional)</span></label>
+          <input type="text" class="form-control" id="cfgBannerSubtitulo" placeholder="Ej: Catálogo Mayorista Online" oninput="actualizarPreviewBanner()">
+        </div>
+
+        <div class="mb-3">
+          <label class="form-label">Imagen de fondo del banner <span class="text-muted" style="font-size:11px;">(opcional)</span></label>
+          <div class="pm-image-row">
+            <div class="pm-image-preview banner-image-preview" id="cfgBannerImagenPreview">🖼️</div>
+            <div style="flex:1; min-width:0;">
+              <input type="file" class="form-control form-control-sm mb-1" id="cfgBannerImagenArchivo" aria-describedby="guia-cfgBannerImagenArchivo" accept="image/*" onchange="onSeleccionarArchivoBanner(event)">
+              <input type="url" class="form-control form-control-sm" id="cfgBannerImagen" aria-describedby="guia-cfgBannerImagenArchivo" placeholder="o pegá una URL de imagen" oninput="actualizarPreviewBanner()">
+<div class="form-text guia-imagen" id="guia-cfgBannerImagenArchivo"><strong>Se recomienda 1600 × 297 px</strong> · JPG/JPEG, PNG y WebP · hasta 20 MB por archivo. Centrá los elementos importantes para que se vean en celular.</div>
+            </div>
+          </div>
+          <div class="pm-image-status" id="cfgBannerImagenStatus"></div>
+          <div class="form-text" style="font-size:11.5px;">Subí una foto y recortala con el editor — abajo se ve cómo queda en escritorio y en celular antes de guardar. Si lo dejás vacío, el banner queda con el fondo de color sin imagen.</div>
+
+          <div class="banner-preview-wrap">
+            <div class="banner-preview-item">
+              <div class="banner-preview-label">Vista en escritorio</div>
+              <div class="banner-mock banner-mock--desktop" id="bannerMockDesktop">
+                <div class="banner-mock-overlay"></div>
+                <div class="banner-mock-text">
+                  <div class="banner-mock-title" id="bannerMockTituloD">Tu negocio</div>
+                  <div class="banner-mock-subtitle" id="bannerMockSubtituloD">Catálogo Mayorista Online</div>
+                </div>
+              </div>
+            </div>
+            <div class="banner-preview-item banner-preview-item--mobile">
+              <div class="banner-preview-label">Vista en celular</div>
+              <div class="banner-mock banner-mock--mobile" id="bannerMockMobile">
+                <div class="banner-mock-overlay"></div>
+                <div class="banner-mock-text">
+                  <div class="banner-mock-title" id="bannerMockTituloM">Tu negocio</div>
+                  <div class="banner-mock-subtitle" id="bannerMockSubtituloM">Catálogo Mayorista Online</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="text-end mt-2"><button type="button" class="btn btn-success" onclick="guardarAparienciaForm()">Guardar apariencia</button></div></section><div class="card p-3 mt-3" id="webAvisos" style="scroll-margin-top:90px"><h5>Mensajes rotativos</h5><div id="muestraMensajes" style="padding:9px 14px;background:#08634b;color:white;text-align:center;border-radius:8px" class="mb-2"></div>
+        <p class="text-muted" style="font-size:12.5px; margin-top:-4px; margin-bottom:14px;">
+          Un mensaje por línea. Cambian cada 4 segundos. Un solo aviso queda fijo. El cartel de temporada, si lo configuraste, se suma a esta lista.
+        </p>
+
+        <div class="mb-3">
+          <textarea class="form-control" id="cfgBannerTopMensajes" rows="4" placeholder="Envíos a todo el país&#10;Stock actualizado&#10;Aceptamos todos los medios de pago"></textarea>
+          <div class="form-text" style="font-size:11.5px;">Un mensaje por renglón. Al vaciar este campo se quitan los avisos regulares. El mínimo de compra se muestra por separado.</div>
+        </div>
+
+        <div class="d-flex justify-content-end mt-3">
+          <button class="btn btn-success" id="btnGuardarBannerTop" onclick="guardarBannerTopForm()">Guardar mensajes</button>
+        </div>
+      </div>
+
+<section class="card p-3 mt-3" id="webCats" style="scroll-margin-top:90px"><h5>Categorías de portada</h5>          <p class="form-text">Se muestran todas las categorías con productos publicados y stock. Para cambiar el orden, usá Productos → Ordenar catálogo.</p>
+          <details id="editorCategorias" class="border rounded p-3 mb-3">
+            <summary class="fw-bold">Imágenes de categorías</summary>
+            <p class="small text-muted mt-2">Elegí una categoría para cambiar su foto en el menú y en la portada. Los productos conservan sus imágenes.</p>
+            <fieldset id="fotoCampos">
+              <label for="fotoCat">Categoría</label>
+              <select id="fotoCat" class="form-select mb-2"></select>
+              <div class="d-flex gap-3 align-items-center">
+                <div id="fotoVista" style="width:88px;height:88px;border-radius:50%;background:#eff3fa;display:grid;place-items:center;flex-shrink:0;overflow:hidden"></div>
+                <div style="min-width:0">
+                  <label for="fotoArchivo">Subir una imagen</label>
+                  <input type="file" id="fotoArchivo" aria-describedby="guia-fotoArchivo" class="form-control form-control-sm" accept="image/jpeg,image/png,image/webp">
+                  <label for="fotoUrl" class="mt-2">O pegar una URL pública HTTPS</label>
+                  <input type="url" id="fotoUrl" aria-describedby="guia-fotoArchivo" class="form-control form-control-sm" maxlength="2048" placeholder="https://…">
+<div class="form-text guia-imagen" id="guia-fotoArchivo"><strong>Se recomienda 900 × 900 px</strong> · JPG/JPEG, PNG y WebP. La foto se muestra en un círculo. Dejá margen alrededor del producto.</div>
+                </div>
+              </div>
+              <div class="d-flex gap-2 flex-wrap mt-3">
+                <button type="button" class="btn btn-primary btn-sm" id="fotoGuardar">Guardar foto</button>
+                <button type="button" class="btn btn-outline-secondary btn-sm" id="fotoAuto">Volver a foto automática</button>
+              </div>
+            </fieldset>
+            <div class="small mt-2" role="status" id="fotoEstado"></div>
+          </details>
+</section><div class="card p-3 mt-3" id="webTema" style="scroll-margin-top:90px"><h5>Colores del panel y de la tienda</h5><div class="mb-3">          <label for="cfgAcentoTienda">Color de botones y marca de la tienda</label>
+          <input id="cfgAcentoTienda" class="form-control form-control-color mb-2" type="color" value="#d90422">
+          <label class="form-label" for="cfgTema">Esquema compartido por el panel y el catálogo</label>
+          <select class="form-select" id="cfgTema">
+            <option value="navy">Violeta cálido (original)</option>
+            <option value="azul">Azul</option>
+            <option value="verde">Verde</option>
+            <option value="rojo">Rojo</option>
+          </select>
+          <div class="form-text">Si activás los colores de temporada, se usan en ambos durante las fechas elegidas. Cada equipo conserva su estilo de panel.</div>
+        </div>
+
+        <div class="mb-3">
+          <div class="form-check form-switch mb-2">
+            <input class="form-check-input" type="checkbox" id="cfgGradPersonalizado" onchange="toggleGradPersonalizado()">
+            <label class="form-check-label" for="cfgGradPersonalizado">Usar un gradiente de color propio en vez de la lista de arriba</label>
+          </div>
+          <div id="cfgGradWrap" class="row g-2" style="display:none;">
+            <div class="col-6">
+              <label class="form-label">Color 1 (arranca el degradé)</label>
+              <input type="color" class="form-control form-control-color w-100" id="cfgGradA" value="#241536">
+            </div>
+            <div class="col-6">
+              <label class="form-label">Color 2 (termina el degradé)</label>
+              <input type="color" class="form-control form-control-color w-100" id="cfgGradB" value="#3a2856">
+            </div>
+          </div>
+          <div class="form-text" style="font-size:11.5px;">Se aplica al encabezado y al banner del catálogo. Los colores de productos, stock y precios no cambian.</div>
+        </div>
+
+        <div class="config-preview-hint mb-3">
+          <span class="ic">ℹ️</span>
+          El color que elijas se aplica tanto a este panel admin como a la página del catálogo, apenas guardás — sin tocar ningún archivo. El banner y los textos solo afectan al catálogo.
+        </div>
+
+        <div class="d-flex justify-content-end mt-3">
+          <button class="btn btn-success" id="btnGuardarApariencia" onclick="guardarAparienciaForm()">Guardar apariencia</button>
+        </div>
+      </div>
+
       <div class="card p-3 mt-3" id="cardTemporada">
         <div class="d-flex justify-content-between align-items-start flex-wrap gap-2">
           <div>
-            <h6 style="margin-bottom:2px;">Tema de temporada</h6>
-            <p class="text-muted mb-0" style="font-size:13px;">Cambia el catálogo para una fecha especial: colores, adornos, fondo, animación, cartel arriba de todo e ícono en los productos. Los colores también se aplican a este panel mientras el tema está activo.</p>
+            <h6 style="margin-bottom:2px;">Adornos y colores de temporada</h6>
+            <p class="text-muted mb-0" style="font-size:13px;">Las imágenes se editan en Banner y portadas. Este tema controla colores, adornos, fondo, animación, cartel arriba de todo e ícono en los productos. Los colores también se aplican a este panel mientras el tema está activo.</p>
           </div>
           <span class="temp-estado" id="tempEstado"></span>
         </div>
@@ -2346,124 +2542,9 @@
       </div>
 
       <div class="card p-3 mt-3">
-        <h6 style="margin-bottom:14px;">Apariencia del catálogo web</h6>
-
-        <div class="mb-3">
-          <label class="form-label">Texto del encabezado (navbar) <span class="text-muted" style="font-size:11px;">(opcional)</span></label>
-          <input type="text" class="form-control" id="cfgNavbarTexto" placeholder="Ej: Mi Negocio Mayorista">
-          <div class="form-text" style="font-size:11.5px;">Es el texto que aparece arriba de todo, al lado del ícono, en cualquier pantalla del catálogo.</div>
-        </div>
-
-        <div class="mb-3">
-          <label class="form-label">Ícono del encabezado <span class="text-muted" style="font-size:11px;">(opcional)</span></label>
-          <input type="text" class="form-control" id="cfgNavbarIcono" maxlength="4" style="max-width:120px;" placeholder="🏬">
-          <div class="form-text" style="font-size:11.5px;">Pegá cualquier emoji (..). Evitá un carrito o una bolsa — ya hay un botón de carrito al lado, y usar el mismo tipo de ícono para las dos cosas confunde al cliente.</div>
-        </div>
-
-        <div class="mb-3">
-          <label class="form-label">Título del banner <span class="text-muted" style="font-size:11px;">(opcional)</span></label>
-          <input type="text" class="form-control" id="cfgBannerTitulo" placeholder="Ej: Mi Negocio Mayorista" oninput="actualizarPreviewBanner()">
-        </div>
-
-        <div class="mb-3">
-          <label class="form-label">Subtítulo del banner <span class="text-muted" style="font-size:11px;">(opcional)</span></label>
-          <input type="text" class="form-control" id="cfgBannerSubtitulo" placeholder="Ej: Catálogo Mayorista Online" oninput="actualizarPreviewBanner()">
-        </div>
-
-        <div class="mb-3">
-          <label class="form-label">Imagen de fondo del banner <span class="text-muted" style="font-size:11px;">(opcional)</span></label>
-          <div class="pm-image-row">
-            <div class="pm-image-preview banner-image-preview" id="cfgBannerImagenPreview">🖼️</div>
-            <div style="flex:1; min-width:0;">
-              <input type="file" class="form-control form-control-sm mb-1" id="cfgBannerImagenArchivo" accept="image/*" onchange="onSeleccionarArchivoBanner(event)">
-              <input type="url" class="form-control form-control-sm" id="cfgBannerImagen" placeholder="o pegá una URL de imagen" oninput="actualizarPreviewBanner()">
-            </div>
-          </div>
-          <div class="pm-image-status" id="cfgBannerImagenStatus"></div>
-          <div class="form-text" style="font-size:11.5px;">Subí una foto y recortala con el editor — abajo se ve cómo queda en escritorio y en celular antes de guardar. Si lo dejás vacío, el banner queda con el fondo de color sin imagen.</div>
-
-          <div class="banner-preview-wrap">
-            <div class="banner-preview-item">
-              <div class="banner-preview-label">Vista en escritorio</div>
-              <div class="banner-mock banner-mock--desktop" id="bannerMockDesktop">
-                <div class="banner-mock-overlay"></div>
-                <div class="banner-mock-text">
-                  <div class="banner-mock-title" id="bannerMockTituloD">Tu negocio</div>
-                  <div class="banner-mock-subtitle" id="bannerMockSubtituloD">Catálogo Mayorista Online</div>
-                </div>
-              </div>
-            </div>
-            <div class="banner-preview-item banner-preview-item--mobile">
-              <div class="banner-preview-label">Vista en celular</div>
-              <div class="banner-mock banner-mock--mobile" id="bannerMockMobile">
-                <div class="banner-mock-overlay"></div>
-                <div class="banner-mock-text">
-                  <div class="banner-mock-title" id="bannerMockTituloM">Tu negocio</div>
-                  <div class="banner-mock-subtitle" id="bannerMockSubtituloM">Catálogo Mayorista Online</div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div class="mb-3">
-          <label class="form-label">Color del sitio <span class="text-muted" style="font-size:11px;">(se aplica acá y en el catálogo)</span></label>
-          <select class="form-select" id="cfgTema">
-            <option value="navy">Violeta cálido (original)</option>
-            <option value="azul">Azul</option>
-            <option value="verde">Verde</option>
-            <option value="rojo">Rojo</option>
-          </select>
-        </div>
-
-        <div class="mb-3">
-          <div class="form-check form-switch mb-2">
-            <input class="form-check-input" type="checkbox" id="cfgGradPersonalizado" onchange="toggleGradPersonalizado()">
-            <label class="form-check-label" for="cfgGradPersonalizado">Usar un gradiente de color propio en vez de la lista de arriba</label>
-          </div>
-          <div id="cfgGradWrap" class="row g-2" style="display:none;">
-            <div class="col-6">
-              <label class="form-label">Color 1 (arranca el degradé)</label>
-              <input type="color" class="form-control form-control-color w-100" id="cfgGradA" value="#241536">
-            </div>
-            <div class="col-6">
-              <label class="form-label">Color 2 (termina el degradé)</label>
-              <input type="color" class="form-control form-control-color w-100" id="cfgGradB" value="#3a2856">
-            </div>
-          </div>
-          <div class="form-text" style="font-size:11.5px;">Se aplica al encabezado y al banner del catálogo. Los colores de productos, stock y precios no cambian.</div>
-        </div>
-
-        <div class="config-preview-hint mb-3">
-          <span class="ic">ℹ️</span>
-          El color que elijas se aplica tanto a este panel admin como a la página del catálogo, apenas guardás — sin tocar ningún archivo. El banner y los textos solo afectan al catálogo.
-        </div>
-
-        <div class="d-flex justify-content-end mt-3">
-          <button class="btn btn-success" id="btnGuardarApariencia" onclick="guardarAparienciaForm()">Guardar apariencia</button>
-        </div>
-      </div>
-
-      <div class="card p-3 mt-3">
-        <h6 style="margin-bottom:6px;">Banner superior (mensajes rotativos)</h6>
-        <p class="text-muted" style="font-size:12.5px; margin-top:-4px; margin-bottom:14px;">
-          Una franja verde arriba de todo el catálogo, que va rotando solo entre los mensajes que escribas acá. Escribí un mensaje por línea — si dejás solo uno, queda fijo sin rotar.
-        </p>
-
-        <div class="mb-3">
-          <textarea class="form-control" id="cfgBannerTopMensajes" rows="4" placeholder="Envíos a todo el país&#10;Stock actualizado&#10;Aceptamos todos los medios de pago"></textarea>
-          <div class="form-text" style="font-size:11.5px;">Un mensaje por renglón. Vaciá el campo entero para ocultar la franja por completo.</div>
-        </div>
-
-        <div class="d-flex justify-content-end mt-3">
-          <button class="btn btn-success" id="btnGuardarBannerTop" onclick="guardarBannerTopForm()">Guardar</button>
-        </div>
-      </div>
-
-      <div class="card p-3 mt-3">
-        <h6 style="margin-bottom:14px;">Beneficios del catálogo (debajo del banner)</h6>
+        <h6 style="margin-bottom:14px;">Redes, contacto y ubicación</h6>
         <p class="text-muted" style="font-size:12.5px; margin-top:-8px; margin-bottom:14px;">
-          Estos son los 6 carteles cortos que aparecen debajo del banner del catálogo. El que dejes vacío, simplemente no se muestra.
+          Estos accesos aparecen encima de la fila deslizable de categorías. El que dejes vacío, simplemente no se muestra.
         </p>
 
         <div class="mb-3">
@@ -2546,12 +2627,13 @@
           <div class="pm-image-actions">
             <label class="btn btn-outline-secondary btn-sm pm-image-btn" style="cursor:pointer;">
               Elegir imagen
-              <input type="file" id="cfgPopupImagenFile" accept="image/*" style="display:none"
+              <input type="file" id="cfgPopupImagenFile" aria-describedby="guia-cfgPopupImagenFile" accept="image/*" style="display:none"
                 onchange="onSeleccionarImagenPopup(event)">
             </label>
             <button class="btn btn-outline-danger btn-sm pm-image-btn" onclick="quitarImagenPopup()">✕ Quitar</button>
           </div>
-          <div class="pm-image-status" id="popupImagenStatus"></div>
+          <div class="form-text guia-imagen" id="guia-cfgPopupImagenFile"><strong>Se recomienda 900 × 900 px</strong> · JPG/JPEG, PNG y WebP. También admite otras proporciones. El lado mayor se reduce a 900 px si lo supera.</div>
+<div class="pm-image-status" id="popupImagenStatus"></div>
           <input type="hidden" id="cfgPopupImagen">
         </div>
 
@@ -2810,6 +2892,92 @@
           <div class="text-muted" style="font-size:11.5px; margin-top:3px;">
             Aparece en la segunda pantalla debajo del total para que el cliente transfiera. Es independiente del CBU / alias de <strong>Datos bancarios</strong> (el de los pedidos): cambiar uno no cambia el otro. Se guarda en esta computadora. Vacío = no se muestra.
           </div>
+        </div>
+        <hr>
+        <h6 style="font-size:14px;">Personalizar</h6>
+        <div class="row g-2 mb-2">
+          <div class="col-12 col-md-6"><label class="form-label" for="pcBienvenida">Mensaje de bienvenida</label>
+            <input type="text" class="form-control form-control-sm" id="pcBienvenida" maxlength="80" placeholder="¡Bienvenido a tu negocio!" onchange="guardarDisenoPantalla()"></div>
+          <div class="col-12 col-md-6"><label class="form-label" for="pcAgradecimiento">Mensaje al recibir el pago</label>
+            <input type="text" class="form-control form-control-sm" id="pcAgradecimiento" maxlength="120" placeholder="Gracias por su compra" onchange="guardarDisenoPantalla()"></div>
+          <div class="col-12"><label class="form-label" for="pcAviso">Aviso fijo abajo (promos, horarios, redes)</label>
+            <input type="text" class="form-control form-control-sm" id="pcAviso" maxlength="160" placeholder="Vacío = no se muestra" onchange="guardarDisenoPantalla()"></div>
+        </div>
+        <div class="mb-2">
+          <div class="form-label mb-1">Estilos listos</div>
+          <div class="d-flex flex-wrap gap-2">
+            <button type="button" class="btn btn-sm" style="background:#0b1220;color:#38bdf8;" onclick="aplicarEstiloPantalla('original')">Original</button>
+            <button type="button" class="btn btn-sm" style="background:#12002e;color:#22d3ee;" onclick="aplicarEstiloPantalla('neon')">Neón</button>
+            <button type="button" class="btn btn-sm" style="background:#7f1d1d;color:#fde047;" onclick="aplicarEstiloPantalla('fuego')">Fuego</button>
+            <button type="button" class="btn btn-sm" style="background:#064e3b;color:#a3e635;" onclick="aplicarEstiloPantalla('tropical')">Tropical</button>
+            <button type="button" class="btn btn-sm" style="background:#4c1d95;color:#f9a8d4;" onclick="aplicarEstiloPantalla('violeta')">Violeta</button>
+            <button type="button" class="btn btn-sm" style="background:#fff7ed;color:#c2410c;border:1px solid #fdba74;" onclick="aplicarEstiloPantalla('claro')">Claro</button>
+          </div>
+        </div>
+        <div class="d-flex flex-wrap align-items-end gap-3 mb-2">
+          <label class="form-label mb-0">Color de fondo<br><input type="color" class="form-control form-control-color" id="pcColorFondo" value="#0b1220" onchange="guardarDisenoPantalla()"></label>
+          <label class="form-label mb-0">Segundo color de fondo<br><input type="color" class="form-control form-control-color" id="pcColorFondo2" value="#1e293b" onchange="guardarDisenoPantalla({ colorFondo2: this.value })"></label>
+          <label class="form-label mb-0">Color destacado<br><input type="color" class="form-control form-control-color" id="pcColorAcento" value="#38bdf8" onchange="guardarDisenoPantalla()"></label>
+          <button type="button" class="btn btn-outline-secondary btn-sm" onclick="restaurarColoresPantalla()">Colores originales</button>
+        </div>
+        <div class="d-flex flex-wrap align-items-end gap-3 mb-2">
+          <label class="form-label mb-0">Tamaño de letra<br>
+            <select class="form-select form-select-sm" id="pcEscala" onchange="guardarDisenoPantalla()">
+              <option value="1">Normal</option><option value="1.15">Grande</option><option value="1.3">Muy grande</option>
+            </select></label>
+          <label class="form-label mb-0">Intensidad del color<br><input type="range" class="form-range" id="pcSaturacion" min="80" max="160" step="5" value="100" onchange="guardarDisenoPantalla()"></label>
+          <label class="form-label mb-0">Brillo<br><input type="range" class="form-range" id="pcBrillo" min="80" max="130" step="5" value="100" onchange="guardarDisenoPantalla()"></label>
+        </div>
+        <label class="d-flex align-items-center gap-2 mb-2" style="cursor:pointer;">
+          <input type="checkbox" id="pcEfectos" onchange="guardarDisenoPantalla()"> Efectos llamativos (fondo en movimiento, brillos y precios que laten)
+        </label>
+        <div class="d-flex flex-wrap align-items-end gap-3 mb-2">
+          <label class="form-label mb-0">Tipo de letra<br>
+            <select class="form-select form-select-sm" id="pcTipografia" onchange="guardarDisenoPantalla()">
+              <option value="sistema">Normal</option><option value="redonda">Redondeada</option><option value="clasica">Clásica</option>
+              <option value="ancha">Ancha</option><option value="impacto">Impacto</option>
+            </select></label>
+          <label class="form-label mb-0">Color del total<br><input type="color" class="form-control form-control-color" id="pcColorTotal" onchange="guardarDisenoPantalla({ colorTotal: this.value })"></label>
+          <label class="form-label mb-0">Tamaño del logo<br>
+            <select class="form-select form-select-sm" id="pcEscalaLogo" onchange="guardarDisenoPantalla()">
+              <option value="1">Normal</option><option value="1.6">Grande</option><option value="2.2">Muy grande</option>
+            </select></label>
+        </div>
+        <div class="d-flex flex-wrap gap-3 mb-2">
+          <label class="d-flex align-items-center gap-2" style="cursor:pointer;"><input type="checkbox" id="pcTotalIzq" onchange="guardarDisenoPantalla()"> Total a la izquierda</label>
+          <label class="d-flex align-items-center gap-2" style="cursor:pointer;"><input type="checkbox" id="pcReloj" checked onchange="guardarDisenoPantalla()"> Mostrar la hora</label>
+          <label class="d-flex align-items-center gap-2" style="cursor:pointer;"><input type="checkbox" id="pcPrecio" checked onchange="guardarDisenoPantalla()"> Mostrar precio por unidad</label>
+          <label class="d-flex align-items-center gap-2" style="cursor:pointer;"><input type="checkbox" id="pcArticulos" checked onchange="guardarDisenoPantalla()"> Mostrar cantidad de artículos</label>
+          <label class="d-flex align-items-center gap-2" style="cursor:pointer;"><input type="checkbox" id="pcAvisoMueve" onchange="guardarDisenoPantalla()"> Aviso en movimiento</label>
+        </div>
+        <div class="mb-2">
+          <label class="form-label" for="pcFondoImagen">Imagen de fondo</label>
+          <input type="file" class="form-control form-control-sm" id="pcFondoImagen" aria-describedby="guia-pcFondoImagen" accept="image/png,image/jpeg,image/webp" onchange="cargarFondoPantalla(this)">
+<div class="form-text guia-imagen" id="guia-pcFondoImagen"><strong>Se recomienda 1600 × 900 px</strong> · JPG/JPEG, PNG y WebP. Usá la proporción de tu pantalla.</div>
+          <div id="pcFondoVista" class="mt-1"></div>
+          <label class="form-label mt-1 mb-0">Cuánto se atenúa la imagen<br><input type="range" class="form-range" id="pcOscurecer" min="0" max="90" step="5" value="60" onchange="guardarDisenoPantalla()"></label>
+        </div>
+        <button type="button" class="btn btn-outline-secondary btn-sm mb-2" onclick="restablecerAparienciaPantalla()">Restablecer toda la apariencia</button>
+        <label class="d-flex align-items-center gap-2 mb-2" style="cursor:pointer;">
+          <input type="checkbox" id="pcTemporada" checked onchange="guardarDisenoPantalla()"> Acompañar el tema de temporada del catálogo (mientras dure, reemplaza los colores)
+        </label>
+        <div class="mb-2">
+          <label class="form-label" for="pcLogo">Logo</label>
+          <input type="file" class="form-control form-control-sm" id="pcLogo" aria-describedby="guia-pcLogo" accept="image/png,image/jpeg,image/webp" onchange="cargarLogoPantalla(this)">
+<div class="form-text guia-imagen" id="guia-pcLogo"><strong>Se recomienda 500 × 200 px</strong> · JPG/JPEG, PNG y WebP. Preferí PNG con fondo transparente.</div>
+          <div id="pcLogoVista" class="mt-1"></div>
+        </div>
+        <div class="mb-2">
+          <label class="d-flex align-items-center gap-2 mb-1" style="cursor:pointer;">
+            <input type="checkbox" id="pcDestacados" checked onchange="guardarDisenoPantalla()"> Mostrar destacados y ofertas cuando no hay una venta en curso
+          </label>
+          <div class="text-muted mb-2" style="font-size:11.5px;">Se toman del catálogo, con su foto, descripción y precio. No salen los productos sin stock, sin precio o no publicados.</div>
+          <label class="form-label" for="pcImagenes">Imágenes propias (opcional, hasta 6): solo se ven si no hay destacados ni ofertas para mostrar</label>
+          <input type="file" class="form-control form-control-sm" id="pcImagenes" aria-describedby="guia-pcImagenes" accept="image/png,image/jpeg,image/webp" multiple onchange="agregarImagenesPantalla(this)">
+<div class="form-text guia-imagen" id="guia-pcImagenes"><strong>Se recomienda 1600 × 900 px</strong> · JPG/JPEG, PNG y WebP. Hasta 6 imágenes. El lado mayor se reduce a 1600 px si lo supera.</div>
+          <div id="pcImagenesVista" class="d-flex flex-wrap gap-2 mt-1"></div>
+          <label class="form-label mt-2 mb-0" for="pcSegundos">Segundos por producto o imagen</label>
+          <input type="number" class="form-control form-control-sm" id="pcSegundos" min="3" max="60" value="8" style="max-width:100px;" onchange="guardarDisenoPantalla()">
         </div>
         <div id="pcEstado" class="text-muted" style="font-size:12.5px;"></div>
         <button class="btn btn-outline-secondary btn-sm mt-2" id="pcBtnPrueba" style="display:none;" onclick="guardarConfigPantallaCliente(true)">Probar en una ventana</button>
@@ -3771,7 +3939,7 @@
     <div class="product-modal-body">
       <input type="hidden" id="pmCodigoOriginal">
 
-      <div class="row g-2">
+      <h6 class="grupo-campo">Identificación</h6><div class="row g-2">
         <div class="col-6">
           <label class="form-label">Código <span class="text-muted" style="font-size:11px;">(opcional)</span></label>
           <div class="d-flex gap-2">
@@ -3816,11 +3984,12 @@
         <div class="pm-image-row">
           <div class="pm-image-preview" id="pmImagenPreview">🖼️</div>
           <div style="flex:1; min-width:0;">
-            <input type="file" class="form-control form-control-sm mb-1" id="pmImagenArchivo" accept="image/*" onchange="onSeleccionarArchivoImagenProducto(event)">
-            <input type="text" class="form-control form-control-sm" id="pmImagen" placeholder="o pegá una URL de imagen" oninput="actualizarPreviewImagenProducto()">
+            <input type="file" class="form-control form-control-sm mb-1" id="pmImagenArchivo" aria-describedby="guia-pmImagenArchivo" accept="image/*" onchange="onSeleccionarArchivoImagenProducto(event)">
+            <input type="text" class="form-control form-control-sm" id="pmImagen" aria-describedby="guia-pmImagenArchivo" placeholder="o pegá una URL de imagen" oninput="actualizarPreviewImagenProducto()">
           </div>
         </div>
-        <div class="pm-image-status" id="pmImagenStatus"></div>
+        <div class="form-text guia-imagen" id="guia-pmImagenArchivo"><strong>Se recomienda 1000 × 1000 px</strong> · JPG/JPEG, PNG y WebP · hasta 20 MB por archivo. Recorte cuadrado. Se guarda a 900 × 900 px.</div>
+<div class="pm-image-status" id="pmImagenStatus"></div>
         <div class="mt-2">
           <label class="form-label" style="font-size:12px;">Color de esta foto <span class="text-muted" style="font-size:11px;">(opcional — si el producto tiene un solo color, dejalo vacío)</span></label>
           <input type="text" class="form-control form-control-sm" id="pmColorPrimario" placeholder="Ej: Rojo" style="max-width:220px;">
@@ -3836,7 +4005,7 @@
         <button type="button" class="btn btn-sm btn-outline-secondary mt-2" onclick="agregarFilaGaleria()">+ Agregar color</button>
       </div>
 
-      <div class="row g-2 mt-2">
+      <h6 class="grupo-campo">Precio y existencias</h6><div class="row g-2 mt-2">
         <div class="col-6">
           <label class="form-label">Precio *</label>
           <input type="number" class="form-control" id="pmPrecio" min="0" step="1" placeholder="0">
@@ -3981,6 +4150,35 @@
 </div>
 
 <!-- ===== RECORTE PANORÁMICO DE IMAGEN DEL BANNER ===== -->
+<dialog id="logoDialog" aria-labelledby="tituloLogo" style="width:min(94vw,560px);max-width:96vw;max-height:92dvh;padding:0;border:0;border-radius:18px;background:#fff;color:#13253d;box-shadow:0 20px 65px #0004">
+  <div class="product-modal-header">
+    <h6 id="tituloLogo">Ajustar logo del local</h6>
+    <button type="button" id="logoCerrar" aria-label="Cerrar">✕</button>
+  </div>
+  <div class="p-3">
+    <p class="small">Arrastrá el logo para moverlo. Usá el control de zoom, la rueda del mouse o dos dedos. El fondo cuadriculado queda transparente.</p>
+    <canvas id="logoMarco" width="680" height="248" tabindex="0" aria-label="Encuadre del logo. Usá las flechas para moverlo." style="display:block;width:100%;height:auto;touch-action:none;cursor:grab;user-select:none;background:repeating-conic-gradient(#e8edf4 0% 25%,white 0% 50%) 0/20px 20px;box-shadow:0 0 0 1px #b6c4d5"></canvas>
+    <div class="d-flex justify-content-between align-items-center mt-3">
+      <label for="logoZoom" class="fw-semibold">Zoom <output id="logoPorcentaje">100%</output></label>
+      <button id="logoReset" type="button" class="btn btn-sm btn-outline-secondary">Restablecer</button>
+    </div>
+    <div class="d-flex gap-2 align-items-center my-2">
+      <button type="button" class="btn btn-outline-secondary" id="logoMenos" aria-label="Alejar">−</button>
+      <input id="logoZoom" type="range" class="form-range" min="25" max="800" step="1" value="100">
+      <button type="button" class="btn btn-outline-secondary" id="logoMas" aria-label="Acercar">+</button>
+    </div>
+    <div class="d-flex gap-3 align-items-center justify-content-center flex-wrap text-center small">
+      <div>Computadora<canvas id="logoPC" width="400" height="124" style="display:block;width:min(40vw,200px);height:auto"></canvas></div>
+      <div>Celular<canvas id="logoMovil" width="196" height="84" style="display:block;width:98px;height:42px"></canvas></div>
+    </div>
+  </div>
+  <div class="d-flex flex-wrap gap-2 justify-content-end p-3 border-top">
+    <button type="button" class="btn btn-outline-secondary" id="logoCancelar">Cancelar</button>
+    <button type="button" class="btn btn-success" id="logoConfirmar">Usar esta imagen</button>
+  </div>
+</dialog>
+<style>#logoDialog::backdrop{background:rgba(7,13,31,.62)}</style>
+
 <div class="product-modal-backdrop" id="cropBannerModalBackdrop">
   <div class="product-modal" style="max-width:520px; width:94vw;">
     <div class="product-modal-header">
@@ -4053,15 +4251,15 @@
 <div class="product-modal-backdrop" id="pedidoAdminModalBackdrop">
   <div class="product-modal pedido-admin-modal">
     <div class="product-modal-header">
-      <h6>Generar Pedido</h6>
+      <h6 id="paTitulo">Generar Pedido</h6>
       <button onclick="cerrarModalPedidoAdmin()">✕</button>
     </div>
 
     <div class="product-modal-body">
 
-      <div class="config-preview-hint mb-3">
+      <div class="config-preview-hint mb-3" id="paAyuda">
         <span class="ic">ℹ️</span>
-        Esto crea un pedido (queda en la sección Pedidos) — no es una venta (no entra en la caja), pero aparta el stock de esos productos hasta que se entregue o se cancele. El ticket actual del POS se usa como detalle del pedido.
+        Esto crea un pedido (queda en la sección Pedidos) — no es una venta (no entra en la caja), y el stock se descuenta recién cuando pase a Preparando. El ticket actual del POS se usa como detalle del pedido.
       </div>
 
       <!-- Selector de cliente existente -->
@@ -4136,8 +4334,21 @@
 
       </div><!-- /paFormularioCliente -->
 
+      <!-- Solo al pasar una venta del POS a Pedidos -->
+      <div class="mb-2" id="paMoverPagoWrap" style="display:none;">
+        <label class="form-label fw-bold">¿El pedido ya está pagado?</label>
+        <div class="form-check">
+          <input class="form-check-input" type="radio" name="paMoverPago" id="paMoverPagado" value="SI" checked>
+          <label class="form-check-label" for="paMoverPagado">Sí: la plata sigue en la caja el día de la venta y el pedido queda cobrado</label>
+        </div>
+        <div class="form-check">
+          <input class="form-check-input" type="radio" name="paMoverPago" id="paMoverPendiente" value="NO">
+          <label class="form-check-label" for="paMoverPendiente">No: la venta sale de la caja y el pedido queda sin cobrar</label>
+        </div>
+      </div>
+
       <!-- Crédito / recargo opcional -->
-      <div class="mb-2">
+      <div class="mb-2" id="paAjusteWrap">
         <label class="form-label" style="font-size:12.5px;font-weight:600;">
           Ajuste de crédito (opcional)
           <span class="text-muted" style="font-size:11px;font-weight:400;">— positivo = recargo, negativo = descuento</span>
@@ -4162,7 +4373,7 @@
 
     <div class="product-modal-actions">
       <button class="btn btn-outline-secondary" onclick="cerrarModalPedidoAdmin()">Cancelar</button>
-      <button class="btn btn-success" id="btnConfirmarPedidoAdmin" onclick="confirmarPedidoAdmin()">Crear Pedido</button>
+      <button class="btn btn-success" id="btnConfirmarPedidoAdmin" onclick="confirmarModalPedido()">Crear Pedido</button>
     </div>
   </div>
 </div>
@@ -4813,7 +5024,7 @@
 <div class="product-modal-backdrop" id="modalFinalizarVentaBackdrop">
   <div class="product-modal" style="width:min(420px,94vw);">
     <div class="product-modal-header">
-      <h6>Finalizar venta — <span id="mfvTotal" style="font-family:monospace;color:var(--green-600);">$0</span></h6>
+      <h6>Finalizar venta <span id="mfvTotal" style="font-family:monospace;color:var(--green-600);">$0</span></h6>
       <button onclick="cerrarModalFinalizarVenta()">✕</button>
     </div>
     <div class="product-modal-body" style="display:flex;flex-direction:column;gap:14px;">
@@ -5036,10 +5247,13 @@
 
 <script defer src="vendor/chart.umd.min.js"></script>
 
-<script src="temporadas.js"></script>
-<script src="informe-errores.js"></script>
+<script src="temporadas.js?v=3.2.1"></script>
+<script src="informe-errores.js?v=3.2.11"></script>
 <script src="veek-auth.js"></script>
-<script src="admin.js?v=3.0.2"></script>
+<script src="admin.js?v=3.2.11-minimal"></script>
+<script src="encuadre.js?v=3.2.11-encuadre"></script>
+<script src="portadas.js?v=3.2.11-guias"></script>
+<script src="imagenes-categoria.js?v=3.2.1"></script>
 <script src="deposito.js"></script>
 <script src="deposito-docs.js"></script>
 <script src="deposito-ficha.js"></script>
